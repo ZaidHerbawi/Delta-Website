@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 96" role="img" aria-label="Delta">
+  <g fill="none" stroke="#5eb3f6" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left pipe opening -->
+    <path d="M10 48 C10 31 26 27 42 27 H98 L128 48 L98 69 H42 C26 69 10 65 10 48 Z" />
+    <!-- Interlocking delta -->
+    <path d="M162 74 L205 26 L248 74 Z" />
+    <path d="M176 68 L214 34 L242 68" />
+    <path d="M154 62 L192 34 L226 62" />
+    <!-- Right pipe body -->
+    <path d="M282 48 H342" />
+    <path d="M282 34 H342 V62 H282 Z" />
+  </g>
+  <!-- Pipe end cap -->
+  <path fill="#5eb3f6" d="M356 27 H378 V69 H356 Z" />
+</svg>

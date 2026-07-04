@@ -1,0 +1,2093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delta Cement Pipes Company</title>
+  <meta name="description" content="Since 1982 — Delta Cement Pipes Company: reinforced and non-reinforced concrete pipes, manholes, culverts, barriers, kerbstones, tiles, home connections, and precast infrastructure for Jordan." />
+  <meta name="keywords" content="concrete pipes Jordan, cement pipes Jordan, precast concrete Jordan, manholes Jordan, infrastructure Jordan, RCP Jordan, Jersey barriers Jordan, box culverts Jordan, sewer pipes Jordan" />
+  <meta name="author" content="Delta Cement Pipes Company" />
+  <meta property="og:title" content="Delta Cement Pipes Company | Infrastructure & Precast" />
+  <meta property="og:description" content="Concrete pipes, manholes, culverts, barriers, kerbstones, tiles, and precast infrastructure — manufacturing since 1982 for Jordanian utilities and public works." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#1e3a8a" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./favicon-192.png" />
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <link rel="shortcut icon" href="./favicon.ico" />
+  <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#eff6ff', 100: '#dbeafe', 200: '#bfdbfe', 300: '#93c5fd',
+              400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8',
+              800: '#1e40af', 900: '#1e3a8a', 950: '#172554',
+              royal: '#1e3a8a', 'royal-light': '#2563eb',
+            }
+          },
+          animation: { 'fade-up': 'fadeUp 0.7s ease-out forwards' },
+          keyframes: {
+            fadeUp: { '0%': { opacity: '0', transform: 'translateY(20px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    html[dir="rtl"] body {
+      font-family: "Cairo", system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .reveal { position: relative; z-index: 0; opacity: 0; transform: translateY(20px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    .reveal-visible { opacity: 1; transform: translateY(0); }
+    .nav-link::after { content: ''; position: absolute; left: 0; bottom: -2px; width: 0; height: 2px; background: #93c5fd; transition: width 0.25s ease; }
+    .nav-link:hover::after { width: 100%; }
+    html[dir="rtl"] .nav-link::after { left: auto; right: 0; }
+
+    /* Premium depth & glass (no WebGL) */
+    .glass-header {
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.92) 0%, rgba(15, 23, 42, 0.82) 100%);
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12), 0 1px 0 rgba(255, 255, 255, 0.06) inset;
+    }
+    .perspective-wrap { perspective: 1400px; perspective-origin: 50% 40%; }
+    .card-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease, border-color 0.35s ease;
+      box-shadow:
+        0 1px 2px rgba(15, 23, 42, 0.04),
+        0 8px 24px rgba(15, 23, 42, 0.06),
+        0 24px 48px rgba(15, 23, 42, 0.04);
+    }
+    .card-3d:hover {
+      transform: translateY(-6px) rotateX(1.5deg) translateZ(0);
+      box-shadow:
+        0 2px 4px rgba(15, 23, 42, 0.06),
+        0 12px 28px rgba(30, 58, 138, 0.12),
+        0 32px 64px rgba(15, 23, 42, 0.08);
+    }
+    .card-3d:active { transform: translateY(-2px) rotateX(0.5deg); }
+    .card-glass-dark {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-color: rgba(255, 255, 255, 0.12) !important;
+    }
+    .card-glass-dark:hover {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.04) 100%);
+      border-color: rgba(125, 211, 252, 0.35) !important;
+    }
+    .filter-chip-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, background-color 0.25s ease, border-color 0.25s ease;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    }
+    .filter-chip-3d:hover:not([aria-pressed="true"]) {
+      transform: translateY(-2px) translateZ(0);
+      box-shadow: 0 6px 16px rgba(30, 58, 138, 0.12);
+    }
+    /* Hero: 100vh factory bg — img uses object-fit: cover (= background-size: cover behavior) */
+    .hero-section {
+      min-height: 100vh;
+      min-height: 100dvh;
+    }
+    .hero-bg-stack {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      background: #0b1628;
+    }
+    .hero-parallax-layer {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 115%;
+      height: 115%;
+      min-width: 100%;
+      min-height: 100%;
+      will-change: transform;
+      transition: transform 0.22s ease-out;
+      transform: translate3d(-50%, -50%, 0);
+    }
+    .hero-bg-img {
+      position: absolute;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      object-fit: cover;
+      object-position: center;
+      background-repeat: no-repeat;
+      image-rendering: auto;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      transform: translateZ(0);
+      animation: heroKenburns 32s ease-in-out infinite alternate;
+    }
+    @keyframes heroKenburns {
+      0% { transform: scale(1.035); }
+      100% { transform: scale(1.075); }
+    }
+    .hero-soft-light {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background: radial-gradient(ellipse 90% 65% at 70% 18%, rgba(59, 130, 246, 0.1), transparent 55%),
+        radial-gradient(ellipse 100% 80% at 50% 100%, rgba(0, 0, 0, 0.38), transparent 55%);
+    }
+    .hero-inner {
+      width: 100%;
+      max-width: 56rem;
+    }
+    @keyframes heroEntrance {
+      from {
+        opacity: 0;
+        transform: translateY(1.25rem);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .hero-entrance > * {
+      opacity: 0;
+      animation: heroEntrance 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .hero-entrance > *:nth-child(1) { animation-delay: 0.06s; }
+    .hero-entrance > *:nth-child(2) { animation-delay: 0.14s; }
+    .hero-entrance > *:nth-child(3) { animation-delay: 0.22s; }
+    .hero-entrance > *:nth-child(4) { animation-delay: 0.3s; }
+    .hero-entrance > *:nth-child(5) { animation-delay: 0.38s; }
+    .hero-text-glow {
+      text-shadow:
+        0 2px 28px rgba(0, 0, 0, 0.45),
+        0 1px 3px rgba(0, 0, 0, 0.55);
+    }
+    .hero-text-glow-soft {
+      text-shadow: 0 1px 18px rgba(0, 0, 0, 0.4);
+    }
+    @keyframes industrialMeshDrift {
+      0% { opacity: 0.35; transform: translate3d(0, 0, 0) scale(1); }
+      50% { opacity: 0.5; transform: translate3d(-1.5%, 1%, 0) scale(1.02); }
+      100% { opacity: 0.35; transform: translate3d(0, 0, 0) scale(1); }
+    }
+    .industrial-mesh {
+      position: absolute;
+      inset: -5%;
+      background:
+        radial-gradient(ellipse 80% 50% at 20% 40%, rgba(56, 189, 248, 0.12), transparent 55%),
+        radial-gradient(ellipse 60% 40% at 80% 60%, rgba(30, 58, 138, 0.25), transparent 50%),
+        linear-gradient(105deg, transparent 40%, rgba(255, 255, 255, 0.03) 50%, transparent 60%);
+      background-size: 120% 120%, 100% 100%, 200% 100%;
+      animation: industrialMeshDrift 28s ease-in-out infinite;
+      pointer-events: none;
+    }
+    @keyframes floatSoft {
+      0%, 100% { transform: translate3d(0, 0, 0); }
+      50% { transform: translate3d(0, -6px, 0); }
+    }
+    .float-soft { animation: floatSoft 7s ease-in-out infinite; }
+    .float-soft-delayed { animation: floatSoft 7s ease-in-out infinite 2.5s; }
+    .hero-cta-3d {
+      transform-style: preserve-3d;
+      transition:
+        transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.45s ease,
+        background-color 0.35s ease,
+        border-color 0.35s ease,
+        color 0.25s ease;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15), 0 12px 28px rgba(0, 0, 0, 0.12);
+    }
+    .hero-cta-3d:hover {
+      transform: translateY(-3px) translateZ(0);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2), 0 20px 44px rgba(30, 58, 138, 0.18);
+    }
+    /* Corporate profile — engineering layout */
+    .section-engineering { background: linear-gradient(180deg, #f8fafc 0%, #fff 100%); }
+    .profile-pillar {
+      transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.35s ease;
+    }
+    .profile-pillar:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(30, 58, 138, 0.1);
+      border-color: rgba(37, 99, 235, 0.25);
+    }
+    .process-timeline { position: relative; }
+    .process-timeline::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 1.75rem;
+      width: 2px;
+      background: linear-gradient(180deg, #1e40af, #93c5fd, #1e3a8a);
+    }
+    html[dir="rtl"] .process-timeline::before { left: auto; right: 1.75rem; }
+    .process-step {
+      position: relative;
+      padding-inline-start: 4.5rem;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    html[dir="rtl"] .process-step { padding-inline-start: 0; padding-inline-end: 4.5rem; }
+    .process-step:hover { transform: translateX(4px); }
+    html[dir="rtl"] .process-step:hover { transform: translateX(-4px); }
+    .process-step-num {
+      position: absolute;
+      inset-inline-start: 0;
+      top: 0.25rem;
+      z-index: 1;
+      display: flex;
+      height: 3rem;
+      width: 3rem;
+      align-items: center;
+      justify-content: center;
+      border-radius: 0.75rem;
+      border: 2px solid #bfdbfe;
+      background: #fff;
+      font-size: 0.875rem;
+      font-weight: 800;
+      color: #1e3a8a;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08), 0 0 0 4px #f8fafc;
+    }
+    .process-step-card {
+      border-radius: 1rem;
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      background: #fff;
+      padding: 1.25rem 1.5rem;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+      transition: border-color 0.3s ease, box-shadow 0.35s ease;
+    }
+    .process-step:hover .process-step-card {
+      border-color: rgba(59, 130, 246, 0.35);
+      box-shadow: 0 12px 32px rgba(30, 58, 138, 0.12);
+    }
+    .lab-card {
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+    }
+    .lab-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 48px rgba(15, 23, 42, 0.1);
+    }
+    .tech-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .tech-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 0.875rem;
+    }
+    .tech-table th {
+      background: linear-gradient(180deg, #1e3a8a, #1e40af);
+      color: #fff;
+      font-weight: 700;
+      text-align: start;
+      padding: 0.75rem 1rem;
+      white-space: nowrap;
+    }
+    .tech-table th:first-child { border-radius: 0.5rem 0 0 0; }
+    html[dir="rtl"] .tech-table th:first-child { border-radius: 0 0.5rem 0 0; }
+    .tech-table th:last-child { border-radius: 0 0.5rem 0 0; }
+    html[dir="rtl"] .tech-table th:last-child { border-radius: 0.5rem 0 0 0; }
+    .tech-table td {
+      padding: 0.65rem 1rem;
+      border-bottom: 1px solid #e2e8f0;
+      background: #fff;
+      vertical-align: top;
+    }
+    .tech-table tr:nth-child(even) td { background: #f8fafc; }
+    .client-logo-slot {
+      display: flex;
+      min-height: 3.5rem;
+      align-items: center;
+      justify-content: center;
+      border-radius: 0.75rem;
+      border: 1px solid #e2e8f0;
+      background: #fff;
+      padding: 0 1rem;
+      text-align: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #475569;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+      transition: border-color 0.25s ease, color 0.25s ease;
+    }
+    .client-logo-slot:hover {
+      border-color: #93c5fd;
+      color: #1e3a8a;
+    }
+    .brand-lockup {
+      text-decoration: none;
+      transition: opacity 0.2s ease;
+    }
+    .brand-lockup:hover { opacity: 0.92; }
+    .brand-lockup:focus-visible {
+      outline: 2px solid rgba(96, 165, 250, 0.85);
+      outline-offset: 3px;
+      border-radius: 0.5rem;
+    }
+    .brand-mark {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-radius: 0.5rem;
+      background: linear-gradient(145deg, #1e3a8a 0%, #2563eb 52%, #1e40af 100%);
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.4), inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+    }
+    .brand-mark img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      -webkit-user-drag: none;
+      user-select: none;
+    }
+    .brand-mark--sm { width: 2.25rem; height: 2.25rem; padding: 0.22rem; }
+    .brand-mark--md { width: 2.75rem; height: 2.75rem; padding: 0.28rem; }
+    .brand-mark--lg { width: 3.25rem; height: 3.25rem; padding: 0.32rem; }
+    .brand-logo {
+      height: 3.125rem;
+      width: auto;
+      max-height: 3.4375rem;
+      object-fit: contain;
+      object-position: center;
+      flex-shrink: 0;
+      display: block;
+      -webkit-user-drag: none;
+      user-select: none;
+    }
+    .brand-name {
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+    .brand-lockup--mobile {
+      padding: 0.65rem 0.75rem;
+      border-radius: 0.75rem;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.04);
+    }
+    .brand-lockup--mobile:hover { background: rgba(255, 255, 255, 0.07); }
+    .nav-scroll { scrollbar-width: thin; }
+    @media (min-width: 1024px) {
+      .process-timeline-lg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+      .process-timeline-lg::before { display: none; }
+      .process-timeline-lg .process-step { padding-inline-start: 0; padding-top: 3.5rem; }
+      .process-timeline-lg .process-step-num { top: 0; inset-inline-start: 50%; transform: translateX(-50%); }
+      html[dir="rtl"] .process-timeline-lg .process-step-num { transform: translateX(50%); }
+      .process-timeline-lg .process-step:hover { transform: translateY(-4px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .process-step:hover { transform: none !important; }
+      .process-timeline-lg .process-step:hover { transform: none !important; }
+      .reveal, .reveal-visible { opacity: 1; transform: none; transition: none; }
+      .card-3d, .filter-chip-3d, .hero-cta-3d { transition: none !important; }
+      .card-3d:hover, .filter-chip-3d:hover, .hero-cta-3d:hover { transform: none !important; }
+      .industrial-mesh { animation: none !important; opacity: 0.4; }
+      .float-soft, .float-soft-delayed { animation: none !important; }
+      .hero-bg-img { animation: none !important; transform: scale(1.05) !important; }
+      .hero-parallax-layer { transform: translate3d(-50%, -50%, 0) !important; transition: none !important; }
+      .hero-entrance > * {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+      }
+    }
+    @media (max-width: 767px) {
+      .card-3d:hover { transform: translateY(-3px); }
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-900 antialiased text-start">
+  <a href="#home" class="absolute start-4 top-4 z-[100] -translate-y-20 rounded-lg bg-white px-4 py-2 text-sm font-semibold text-primary-royal shadow-lg ring-2 ring-primary-200 transition-transform focus:translate-y-0" data-i18n="nav.skip">Skip to content</a>
+  <div id="menu-overlay" class="fixed inset-0 z-40 hidden bg-slate-900/60 backdrop-blur-sm md:hidden" aria-hidden="true"></div>
+
+  <header class="glass-header sticky top-0 z-50 border-b border-white/10 shadow-xl backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8" aria-label="Primary">
+      <a href="#home" class="brand-lockup flex min-w-0 shrink-0 items-center gap-2.5 text-base font-bold text-white sm:gap-3 sm:text-lg">
+        <img
+          src="./logo.png"
+          alt="Delta Logo"
+          class="brand-logo"
+          width="50"
+          height="50"
+          decoding="async"
+        />
+        <span class="brand-name max-w-[10rem] truncate sm:max-w-xs lg:max-w-none" data-i18n="nav.brand">Delta Cement Pipes Company</span>
+      </a>
+      <ul class="nav-scroll hidden max-w-[52vw] items-center gap-x-2 overflow-x-auto lg:flex xl:max-w-none xl:gap-x-3">
+        <li class="shrink-0"><a href="#home" class="nav-link relative whitespace-nowrap px-1 text-[10px] font-bold uppercase tracking-wider text-slate-200 hover:text-white xl:text-[11px]" data-i18n="nav.home">Home</a></li>
+        <li class="shrink-0"><a href="#profile" class="nav-link relative whitespace-nowrap px-1 text-[10px] font-bold uppercase tracking-wider text-slate-200 hover:text-white xl:text-[11px]" data-i18n="nav.profile">Profile</a></li>
+        <li class="shrink-0"><a href="#process" class="nav-link relative whitespace-nowrap px-1 text-[10px] font-bold uppercase tracking-wider text-slate-200 hover:text-white xl:text-[11px]" data-i18n="nav.process">Manufacturing</a></li>
+        <li class="shrink-0"><a href="#products" class="nav-link relative whitespace-nowrap px-1 text-[10px] font-bold uppercase tracking-wider text-slate-200 hover:text-white xl:text-[11px]" data-i18n="nav.products">Products</a></li>
+        <li class="shrink-0"><a href="#technical" class="nav-link relative whitespace-nowrap px-1 text-[10px] font-bold uppercase tracking-wider text-slate-200 hover:text-white xl:text-[11px]" data-i18n="nav.technical">Technical</a></li>
+        <li class="shrink-0"><a href="#laboratory" class="nav-link relative whitespace-nowrap px-1 text-[10px] font-bold uppercase tracking-wider text-slate-200 hover:text-white xl:text-[11px]" data-i18n="nav.laboratory">Lab</a></li>
+        <li class="shrink-0"><a href="#projects" class="nav-link relative whitespace-nowrap px-1 text-[10px] font-bold uppercase tracking-wider text-slate-200 hover:text-white xl:text-[11px]" data-i18n="nav.projects">Projects</a></li>
+        <li class="shrink-0"><a href="#certifications" class="nav-link relative whitespace-nowrap px-1 text-[10px] font-bold uppercase tracking-wider text-slate-200 hover:text-white xl:text-[11px]" data-i18n="nav.certifications">Standards</a></li>
+        <li class="shrink-0"><a href="#contact" class="nav-link relative whitespace-nowrap px-1 text-[10px] font-bold uppercase tracking-wider text-slate-200 hover:text-white xl:text-[11px]" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="flex shrink-0 items-center gap-2">
+        <button type="button" data-lang="en" class="lang-btn rounded-md border border-white/25 bg-white/10 px-2.5 py-1 text-xs font-bold text-white hover:bg-white/20" aria-pressed="true">EN</button>
+        <button type="button" data-lang="ar" class="lang-btn rounded-md border border-white/25 px-2.5 py-1 text-xs font-bold text-slate-300 hover:bg-white/10" aria-pressed="false">ع</button>
+        <button type="button" id="mobile-menu-btn" class="inline-flex rounded-lg p-2 text-white hover:bg-white/10 lg:hidden" aria-expanded="false" aria-controls="mobile-menu" data-i18n-attr="aria-label" data-i18n-attr-key="a11y.menu" aria-label="Menu">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="hidden border-t border-white/10 bg-slate-900 px-4 py-4 lg:hidden">
+      <a href="#home" class="brand-lockup brand-lockup--mobile nav-mobile-link mb-3 flex items-center gap-3 text-base font-bold text-white">
+        <span class="brand-mark brand-mark--md" aria-hidden="true">
+          <img src="./logo.png" alt="" width="44" height="44" decoding="async" />
+        </span>
+        <span class="brand-name" data-i18n="nav.brand">Delta Cement Pipes Company</span>
+      </a>
+      <ul class="flex flex-col gap-1">
+        <li><a href="#home" class="nav-mobile-link block rounded-lg px-4 py-3 text-sm font-medium text-slate-100 hover:bg-white/5" data-i18n="nav.home">Home</a></li>
+        <li><a href="#profile" class="nav-mobile-link block rounded-lg px-4 py-3 text-sm font-medium text-slate-100 hover:bg-white/5" data-i18n="nav.profile">Company profile</a></li>
+        <li><a href="#process" class="nav-mobile-link block rounded-lg px-4 py-3 text-sm font-medium text-slate-100 hover:bg-white/5" data-i18n="nav.process">Manufacturing</a></li>
+        <li><a href="#products" class="nav-mobile-link block rounded-lg px-4 py-3 text-sm font-medium text-slate-100 hover:bg-white/5" data-i18n="nav.products">Products</a></li>
+        <li><a href="#technical" class="nav-mobile-link block rounded-lg px-4 py-3 text-sm font-medium text-slate-100 hover:bg-white/5" data-i18n="nav.technical">Technical data</a></li>
+        <li><a href="#laboratory" class="nav-mobile-link block rounded-lg px-4 py-3 text-sm font-medium text-slate-100 hover:bg-white/5" data-i18n="nav.laboratory">Lab results</a></li>
+        <li><a href="#projects" class="nav-mobile-link block rounded-lg px-4 py-3 text-sm font-medium text-slate-100 hover:bg-white/5" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#certifications" class="nav-mobile-link block rounded-lg px-4 py-3 text-sm font-medium text-slate-100 hover:bg-white/5" data-i18n="nav.certifications">Standards</a></li>
+        <li><a href="#why-us" class="nav-mobile-link block rounded-lg px-4 py-3 text-sm font-medium text-slate-100 hover:bg-white/5" data-i18n="nav.why">Why us</a></li>
+        <li><a href="#contact" class="nav-mobile-link block rounded-lg px-4 py-3 text-sm font-medium text-slate-100 hover:bg-white/5" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="relative isolate">
+    <!-- Hero -->
+    <section id="home" class="hero-section relative isolate min-h-screen overflow-hidden scroll-mt-20 text-white">
+      <div class="hero-bg-stack" aria-hidden="true">
+        <div id="hero-parallax-wrap" class="hero-parallax-layer z-0">
+          <img
+            id="hero-parallax-img"
+            src="./Firefly_Gemini%20Flash.png"
+            alt="Delta Cement Pipes factory"
+            class="hero-bg-img"
+            width="1920"
+            height="1080"
+            loading="eager"
+            decoding="async"
+            fetchpriority="high"
+            data-i18n-attr="alt"
+            data-i18n-attr-key="hero.bgAlt"
+          />
+        </div>
+        <div
+          class="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-r from-slate-950/85 via-slate-900/70 to-slate-900/40 rtl:bg-gradient-to-l"
+          aria-hidden="true"
+        ></div>
+        <div class="hero-soft-light" aria-hidden="true"></div>
+      </div>
+      <div class="relative z-10 mx-auto flex min-h-screen w-full max-w-7xl items-center px-6 py-24 sm:px-8">
+        <div
+          class="hero-inner hero-entrance flex w-full max-w-4xl flex-col items-start justify-center text-start ms-0 me-auto rtl:ms-auto rtl:me-0 rtl:items-end rtl:text-end"
+        >
+          <p class="text-xs font-bold uppercase tracking-[0.35em] text-sky-300/95 sm:text-sm hero-text-glow-soft" data-i18n="hero.kicker">Industrial precast & pipe systems</p>
+          <h1 class="mt-5 text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl xl:text-[3.5rem] xl:leading-[1.06] text-balance hero-text-glow" data-i18n="hero.headline">Leading concrete pipe & infrastructure solutions since 1982</h1>
+          <p class="mt-5 text-lg font-semibold text-sky-100/95 sm:text-xl hero-text-glow-soft" data-i18n="hero.subhead">Delta Cement Pipes Company</p>
+          <p class="mt-6 max-w-2xl text-base leading-relaxed text-slate-200/95 sm:text-lg hero-text-glow-soft" data-i18n="hero.lead">Reinforced concrete pipes, cement pipes, manholes, barriers, and precast products for municipalities, contractors, and engineering consultants.</p>
+          <div class="mt-10 flex w-full flex-wrap gap-4 justify-start rtl:justify-end">
+            <a href="#products" class="hero-cta-3d group float-soft inline-flex items-center gap-2 rounded-xl bg-white px-7 py-3.5 text-base font-bold text-primary-royal hover:bg-sky-50">
+              <span data-i18n="hero.ctaProducts">View Products</span>
+              <svg class="h-5 w-5 transition-transform duration-300 group-hover:translate-x-0.5 rtl:rotate-180 rtl:group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="#contact" class="hero-cta-3d float-soft-delayed inline-flex items-center rounded-xl border-2 border-white/45 bg-white/12 px-7 py-3.5 text-base font-bold text-white shadow-lg shadow-black/15 backdrop-blur-sm hover:border-white/75 hover:bg-white/18" data-i18n="hero.ctaQuote">Request Quotation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section id="stats" class="relative z-20 -mt-14 pb-6 sm:-mt-16" aria-labelledby="stats-heading">
+      <h2 id="stats-heading" class="sr-only" data-i18n="stats.sectionTitle">Company statistics</h2>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="card-3d rounded-2xl border border-slate-200/80 bg-white/90 p-6 ring-1 ring-slate-900/5 backdrop-blur-lg">
+            <div class="text-3xl font-black tracking-tight text-primary-royal sm:text-4xl tabular-nums" data-i18n="stats.foundedValue">1982</div>
+            <p class="mt-2 text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="stats.foundedLabel">Year founded</p>
+          </div>
+          <div class="card-3d rounded-2xl border border-slate-200/80 bg-white/90 p-6 ring-1 ring-slate-900/5 backdrop-blur-lg" style="transition-delay:80ms">
+            <div class="text-3xl font-black tracking-tight text-primary-royal sm:text-4xl"><span class="counter tabular-nums" data-target="40" data-suffix="+">0</span></div>
+            <p class="mt-2 text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="stats.experienceLabel">Years of manufacturing experience</p>
+          </div>
+          <div class="card-3d rounded-2xl border border-slate-200/80 bg-white/90 p-6 ring-1 ring-slate-900/5 backdrop-blur-lg" style="transition-delay:160ms">
+            <div class="text-2xl font-black leading-tight tracking-tight text-primary-royal sm:text-3xl" data-i18n="stats.volumeHeadline">Thousands</div>
+            <p class="mt-2 text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="stats.volumeLabel">Concrete products manufactured over decades</p>
+          </div>
+          <div class="card-3d rounded-2xl border border-slate-200/80 bg-white/90 p-6 ring-1 ring-slate-900/5 backdrop-blur-lg" style="transition-delay:240ms">
+            <div class="text-lg font-black leading-snug tracking-tight text-primary-royal sm:text-xl" data-i18n="stats.trustHeadline">Public sector & utilities</div>
+            <p class="mt-2 text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="stats.trustLabel">Trusted for ministry, Water Authority, municipal, and GAM infrastructure work</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-hidden="true"><div class="h-px bg-gradient-to-r from-transparent via-slate-300 to-transparent"></div></div>
+
+    <!-- Company Profile -->
+    <section id="profile" class="scroll-mt-24 section-engineering py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-primary-600" data-i18n="profile.overline">Corporate profile</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl" data-i18n="profile.title">Delta Cement Pipes Company</h2>
+          <p class="mt-4 text-lg leading-relaxed text-slate-600" data-i18n="profile.subtitle">Jordanian manufacturer of concrete pipes and precast infrastructure since 1982.</p>
+        </div>
+        <div class="reveal mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <article class="profile-pillar rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <p class="text-xs font-bold uppercase tracking-wider text-primary-600" data-i18n="profile.historyTitle">Company history</p>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600" data-i18n="profile.historyBody">Established in 1982.</p>
+          </article>
+          <article class="profile-pillar rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <p class="text-xs font-bold uppercase tracking-wider text-primary-600" data-i18n="profile.expertiseTitle">Manufacturing expertise</p>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600" data-i18n="profile.expertiseBody">Factory processes and engineering supervision.</p>
+          </article>
+          <article class="profile-pillar rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <p class="text-xs font-bold uppercase tracking-wider text-primary-600" data-i18n="profile.capacityTitle">Factory capabilities & capacity</p>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600" data-i18n="profile.capacityBody">Automated and semi-automated production lines.</p>
+          </article>
+          <article class="profile-pillar rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <p class="text-xs font-bold uppercase tracking-wider text-primary-600" data-i18n="profile.specializationTitle">Infrastructure specialization</p>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600" data-i18n="profile.specializationBody">Pipes, manholes, culverts, barriers, kerbs, tiles, home connections.</p>
+          </article>
+          <article class="profile-pillar rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <p class="text-xs font-bold uppercase tracking-wider text-primary-600" data-i18n="profile.supervisionTitle">Engineering supervision</p>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600" data-i18n="profile.supervisionBody">Technical coordination on the production floor.</p>
+          </article>
+          <article class="profile-pillar rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <p class="text-xs font-bold uppercase tracking-wider text-primary-600" data-i18n="profile.qcTitle">Quality control systems</p>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600" data-i18n="profile.qcBody">Material, process, and finished-product verification.</p>
+          </article>
+        </div>
+        <div class="reveal mt-10 grid gap-8 lg:grid-cols-2">
+          <div class="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
+            <p class="text-xs font-bold uppercase tracking-wider text-primary-600" data-i18n="profile.standardsTitle">Manufacturing standards</p>
+            <p class="mt-3 leading-relaxed text-slate-600" data-i18n="profile.standardsBody">Jordanian, British, and American standards as specified in contracts.</p>
+            <p class="mt-6 text-xs font-bold uppercase tracking-wider text-primary-600" data-i18n="profile.reputationTitle">Market reputation</p>
+            <p class="mt-3 leading-relaxed text-slate-600" data-i18n="profile.reputationBody">Trusted industrial supplier for national infrastructure programmes.</p>
+          </div>
+          <div class="rounded-2xl border border-primary-100 bg-gradient-to-br from-primary-50 to-white p-8 shadow-sm">
+            <p class="text-xs font-bold uppercase tracking-wider text-primary-700" data-i18n="profile.clientsTitle">Who we serve</p>
+            <ul class="mt-5 grid gap-3 sm:grid-cols-2">
+              <li class="flex items-center gap-2 text-sm font-semibold text-slate-700 rtl:flex-row-reverse"><span class="text-primary-600" aria-hidden="true">◆</span><span data-i18n="profile.c1">Government ministries</span></li>
+              <li class="flex items-center gap-2 text-sm font-semibold text-slate-700 rtl:flex-row-reverse"><span class="text-primary-600" aria-hidden="true">◆</span><span data-i18n="profile.c2">Water Authority</span></li>
+              <li class="flex items-center gap-2 text-sm font-semibold text-slate-700 rtl:flex-row-reverse"><span class="text-primary-600" aria-hidden="true">◆</span><span data-i18n="profile.c3">Municipalities</span></li>
+              <li class="flex items-center gap-2 text-sm font-semibold text-slate-700 rtl:flex-row-reverse"><span class="text-primary-600" aria-hidden="true">◆</span><span data-i18n="profile.c4">Greater Amman Municipality (GAM)</span></li>
+              <li class="flex items-center gap-2 text-sm font-semibold text-slate-700 rtl:flex-row-reverse"><span class="text-primary-600" aria-hidden="true">◆</span><span data-i18n="profile.c5">Consultants & engineering offices</span></li>
+              <li class="flex items-center gap-2 text-sm font-semibold text-slate-700 rtl:flex-row-reverse"><span class="text-primary-600" aria-hidden="true">◆</span><span data-i18n="profile.c6">Infrastructure contractors</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manufacturing Process -->
+    <section id="process" class="scroll-mt-24 border-y border-slate-200 bg-slate-900 py-20 text-white sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-sky-400" data-i18n="process.overline">Industrial workflow</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl" data-i18n="process.title">Manufacturing process</h2>
+          <p class="mt-4 text-lg text-slate-300" data-i18n="process.subtitle">Controlled production stages for specification-driven infrastructure manufacturing.</p>
+        </div>
+        <div id="process-timeline" class="process-timeline process-timeline-lg reveal mt-14 space-y-8 lg:space-y-0"></div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="scroll-mt-24 bg-white py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-primary-600" data-i18n="products.overline">Product catalogue</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl" data-i18n="products.title">Engineered precast & pipes</h2>
+          <p class="mt-4 text-lg text-slate-600" data-i18n="products.subtitle">Certified-quality reinforced concrete pipes, manholes, barriers, culverts, and infrastructure precast for Jordan and the region.</p>
+        </div>
+        <div id="product-filters" class="reveal perspective-wrap mt-10 flex flex-wrap justify-center gap-2" role="tablist" aria-label="Product categories">
+          <button type="button" data-filter="all" class="product-filter filter-chip-3d rounded-full border-2 border-primary-royal bg-primary-royal px-4 py-2 text-xs font-bold uppercase tracking-wide text-white sm:px-5 sm:text-sm" aria-pressed="true" data-i18n="filter.all">All</button>
+          <button type="button" data-filter="rcp" class="product-filter filter-chip-3d rounded-full border-2 border-slate-200 bg-slate-50 px-4 py-2 text-xs font-bold uppercase tracking-wide text-slate-700 sm:px-5 sm:text-sm" aria-pressed="false" data-i18n="filter.rcp">Reinforced pipes</button>
+          <button type="button" data-filter="nrcp" class="product-filter filter-chip-3d rounded-full border-2 border-slate-200 bg-slate-50 px-4 py-2 text-xs font-bold uppercase tracking-wide text-slate-700 sm:px-5 sm:text-sm" aria-pressed="false" data-i18n="filter.nrcp">Non-reinforced pipes</button>
+          <button type="button" data-filter="manhole" class="product-filter filter-chip-3d rounded-full border-2 border-slate-200 bg-slate-50 px-4 py-2 text-xs font-bold uppercase tracking-wide text-slate-700 sm:px-5 sm:text-sm" aria-pressed="false" data-i18n="filter.manhole">Manholes</button>
+          <button type="button" data-filter="culvert" class="product-filter filter-chip-3d rounded-full border-2 border-slate-200 bg-slate-50 px-4 py-2 text-xs font-bold uppercase tracking-wide text-slate-700 sm:px-5 sm:text-sm" aria-pressed="false" data-i18n="filter.culvert">Culverts</button>
+          <button type="button" data-filter="barrier" class="product-filter filter-chip-3d rounded-full border-2 border-slate-200 bg-slate-50 px-4 py-2 text-xs font-bold uppercase tracking-wide text-slate-700 sm:px-5 sm:text-sm" aria-pressed="false" data-i18n="filter.barrier">Barriers</button>
+          <button type="button" data-filter="kerb" class="product-filter filter-chip-3d rounded-full border-2 border-slate-200 bg-slate-50 px-4 py-2 text-xs font-bold uppercase tracking-wide text-slate-700 sm:px-5 sm:text-sm" aria-pressed="false" data-i18n="filter.kerb">Kerbstones</button>
+          <button type="button" data-filter="tile" class="product-filter filter-chip-3d rounded-full border-2 border-slate-200 bg-slate-50 px-4 py-2 text-xs font-bold uppercase tracking-wide text-slate-700 sm:px-5 sm:text-sm" aria-pressed="false" data-i18n="filter.tile">Concrete tiles</button>
+          <button type="button" data-filter="homeconn" class="product-filter filter-chip-3d rounded-full border-2 border-slate-200 bg-slate-50 px-4 py-2 text-xs font-bold uppercase tracking-wide text-slate-700 sm:px-5 sm:text-sm" aria-pressed="false" data-i18n="filter.homeconn">Home connections</button>
+        </div>
+        <div class="perspective-wrap">
+          <div id="products-grid" class="mt-12 grid min-h-[200px] auto-rows-fr gap-8 sm:grid-cols-2 xl:grid-cols-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical specifications -->
+    <section id="technical" class="scroll-mt-24 bg-slate-50 py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-primary-600" data-i18n="tech.overline">Engineering data</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl" data-i18n="tech.title">Technical specifications</h2>
+          <p class="mt-4 text-lg text-slate-600" data-i18n="tech.subtitle">Manufactured to BOQ, drawings, and referenced standards — confirm exact values with our technical team.</p>
+        </div>
+        <div class="reveal mt-12 space-y-10">
+          <div class="card-3d overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm ring-1 ring-slate-900/5">
+            <div class="border-b border-slate-100 bg-slate-900 px-5 py-3">
+              <h3 class="text-sm font-bold uppercase tracking-wider text-white" data-i18n="tech.table1Title">Concrete pipes — typical scope</h3>
+            </div>
+            <div id="tech-table-pipes" class="tech-table-wrap p-2 sm:p-4"></div>
+          </div>
+          <div class="card-3d overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm ring-1 ring-slate-900/5">
+            <div class="border-b border-slate-100 bg-slate-900 px-5 py-3">
+              <h3 class="text-sm font-bold uppercase tracking-wider text-white" data-i18n="tech.table2Title">Precast elements — typical scope</h3>
+            </div>
+            <div id="tech-table-precast" class="tech-table-wrap p-2 sm:p-4"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Laboratory test results -->
+    <section id="laboratory" class="scroll-mt-24 bg-white py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-primary-600" data-i18n="lab.overline">Quality assurance</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl" data-i18n="lab.title">Laboratory test results</h2>
+          <p class="mt-4 text-lg text-slate-600" data-i18n="lab.subtitle">Documented testing aligned with Jordanian practice and RSS protocols where specified.</p>
+        </div>
+        <div class="reveal mt-8 flex flex-wrap justify-center gap-3">
+          <span class="inline-flex items-center gap-2 rounded-full border border-sky-200 bg-sky-50 px-4 py-2 text-xs font-bold uppercase tracking-wide text-sky-900" data-i18n="lab.jordanBadge">Jordanian standards</span>
+          <span class="inline-flex items-center gap-2 rounded-full border border-primary-200 bg-primary-50 px-4 py-2 text-xs font-bold uppercase tracking-wide text-primary-900" data-i18n="lab.rssBadge">RSS coordination</span>
+          <span class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-xs font-bold uppercase tracking-wide text-slate-700" data-i18n="lab.qaBadge">Quality-controlled manufacturing</span>
+        </div>
+        <div id="lab-results-grid" class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+        <p class="reveal mx-auto mt-10 max-w-2xl text-center text-sm text-slate-500" data-i18n="lab.disclaimer">Specific test values are issued per project batch.</p>
+        <div class="reveal mt-8 flex flex-wrap justify-center gap-4">
+          <a href="#contact" class="hero-cta-3d inline-flex items-center gap-2 rounded-xl bg-primary-royal px-6 py-3 text-sm font-bold text-white hover:bg-primary-800">
+            <span data-i18n="lab.requestBtn">Request test documentation</span>
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </a>
+          <p class="w-full text-center text-xs text-slate-400" data-i18n="lab.downloadHint">PDF reports available on request</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects & clients -->
+    <section id="projects" class="relative scroll-mt-24 overflow-hidden border-y border-slate-200 bg-slate-50 py-20 sm:py-24">
+      <div class="industrial-mesh opacity-[0.08]" aria-hidden="true"></div>
+      <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-primary-600" data-i18n="projects.overline">Markets we serve</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl" data-i18n="projects.title">Infrastructure programmes</h2>
+          <p class="mt-4 text-lg text-slate-600" data-i18n="projects.subtitle">Supply to ministry, Water Authority, municipal, and GAM infrastructure works.</p>
+        </div>
+        <div class="reveal mt-12">
+          <p class="text-center text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="projects.clientsTitle">Clients & sectors</p>
+          <p class="mt-2 text-center text-sm text-slate-600" data-i18n="projects.clientsSubtitle">Public infrastructure, utilities, and contractor partnerships.</p>
+          <div id="clients-grid" class="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6"></div>
+        </div>
+        <div id="projects-grid" class="mt-14 grid gap-8 md:grid-cols-2"></div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="relative scroll-mt-24 overflow-hidden bg-slate-900 py-20 text-white sm:py-24">
+      <div class="industrial-mesh opacity-50 mix-blend-screen" aria-hidden="true"></div>
+      <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-sky-400" data-i18n="cert.overline">Quality & compliance</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl" data-i18n="cert.title">Certifications & standards</h2>
+          <p class="mt-4 text-lg text-slate-300" data-i18n="cert.subtitle">Testing, traceability, and alignment with Jordanian specifications and engineering best practices.</p>
+        </div>
+        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="reveal card-3d card-glass-dark rounded-2xl border border-white/10 p-6">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-500/20 text-2xl" aria-hidden="true">◎</div>
+            <h3 class="mt-4 text-lg font-bold" data-i18n="cert.card1Title">Jordanian standards</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400" data-i18n="cert.card1Body">Production and documentation aligned to Jordanian codes and tender requirements for public infrastructure and utilities.</p>
+          </article>
+          <article class="reveal card-3d card-glass-dark rounded-2xl border border-white/10 p-6" style="transition-delay:80ms">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-500/20 text-2xl" aria-hidden="true">✓</div>
+            <h3 class="mt-4 text-lg font-bold" data-i18n="cert.card2Title">British standards (BS)</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400" data-i18n="cert.card2Body">Where projects reference BS specifications, materials and dimensional controls follow the cited standard and consultant submittals.</p>
+          </article>
+          <article class="reveal card-3d card-glass-dark rounded-2xl border border-white/10 p-6" style="transition-delay:160ms">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-500/20 text-2xl" aria-hidden="true">⚙</div>
+            <h3 class="mt-4 text-lg font-bold" data-i18n="cert.card3Title">American standards (ASTM / AASHTO)</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400" data-i18n="cert.card3Body">When employers specify US-referenced standards, applicable requirements are incorporated into QC checks and product release documentation.</p>
+          </article>
+          <article class="reveal card-3d card-glass-dark rounded-2xl border border-white/10 p-6" style="transition-delay:240ms">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-500/20 text-2xl" aria-hidden="true">📋</div>
+            <h3 class="mt-4 text-lg font-bold" data-i18n="cert.card4Title">Quality-controlled manufacturing</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400" data-i18n="cert.card4Body">Systematic batching, curing, dimensional verification, and traceability across automated and semi-automated production lines.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why us -->
+    <section id="why-us" class="scroll-mt-24 bg-white py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-primary-600" data-i18n="why.overline">Why partner with us</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl" data-i18n="why.title">Built for tenders & major contractors</h2>
+        </div>
+        <div class="perspective-wrap mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="reveal card-3d group rounded-2xl border border-slate-200 bg-gradient-to-br from-white to-slate-50 p-6">
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-primary-royal" data-i18n="why.f1Title">High-quality manufacturing</h3>
+            <p class="mt-2 text-sm text-slate-600" data-i18n="why.f1Body">Modern equipment, trained crews, and rigorous QC for every pour and lift.</p>
+          </article>
+          <article class="reveal card-3d group rounded-2xl border border-slate-200 bg-gradient-to-br from-white to-slate-50 p-6" style="transition-delay:60ms">
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-primary-royal" data-i18n="why.f2Title">Fast delivery</h3>
+            <p class="mt-2 text-sm text-slate-600" data-i18n="why.f2Body">Fleet coordination and staging to align with your construction schedule.</p>
+          </article>
+          <article class="reveal card-3d group rounded-2xl border border-slate-200 bg-gradient-to-br from-white to-slate-50 p-6" style="transition-delay:120ms">
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-primary-royal" data-i18n="why.f3Title">Engineering support</h3>
+            <p class="mt-2 text-sm text-slate-600" data-i18n="why.f3Body">Technical clarifications, shop drawings, and site advisory for consultants.</p>
+          </article>
+          <article class="reveal card-3d group rounded-2xl border border-slate-200 bg-gradient-to-br from-white to-slate-50 p-6" style="transition-delay:180ms">
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-primary-royal" data-i18n="why.f4Title">Competitive pricing</h3>
+            <p class="mt-2 text-sm text-slate-600" data-i18n="why.f4Body">Transparent quotations for BOQ-driven infrastructure packages.</p>
+          </article>
+          <article class="reveal card-3d group rounded-2xl border border-slate-200 bg-gradient-to-br from-white to-slate-50 p-6" style="transition-delay:240ms">
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-primary-royal" data-i18n="why.f5Title">Modern production lines</h3>
+            <p class="mt-2 text-sm text-slate-600" data-i18n="why.f5Body">Dedicated lines for pipes, manholes, barriers, and custom precast elements.</p>
+          </article>
+          <article class="reveal card-3d group rounded-2xl border border-slate-200 bg-gradient-to-br from-white to-slate-50 p-6" style="transition-delay:300ms">
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-primary-royal" data-i18n="why.f6Title">Experienced team</h3>
+            <p class="mt-2 text-sm text-slate-600" data-i18n="why.f6Body">Decades of combined experience serving municipalities and EPC contractors.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About (mission & vision) -->
+    <section id="about" class="scroll-mt-24 bg-slate-50 py-20 sm:py-24">
+      <div class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-primary-900 to-primary-800 text-white">
+        <div class="absolute inset-0 opacity-30" style="background-image:radial-gradient(circle at 20% 50%,rgba(56,189,248,.25),transparent 50%)" aria-hidden="true"></div>
+        <div class="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-18 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-[0.25em] text-sky-300" data-i18n="aboutPage.overline">Manufacturing excellence</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl" data-i18n="aboutPage.title">About Delta Cement Pipes Company</h2>
+          <p class="mt-5 max-w-3xl text-lg leading-relaxed text-slate-200" data-i18n="aboutPage.tagline">Industrial-scale production of reinforced concrete pipes, manholes, Jersey barriers, box culverts, and custom precast—engineered for reliability on Jordan’s critical infrastructure.</p>
+        </div>
+      </div>
+      <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+        <div class="reveal grid gap-12 lg:grid-cols-2 lg:items-center">
+          <div>
+            <h3 class="text-2xl font-bold text-slate-900" data-i18n="aboutPage.historyTitle">Manufacturing & capabilities</h3>
+            <p class="mt-4 text-slate-600 leading-relaxed" data-i18n="aboutPage.historyBody">Our facility supports government tenders, contractor supply agreements, and consultant-led projects with documented quality assurance, production traceability, and logistics aligned to site milestones.</p>
+            <ul class="mt-6 space-y-3 text-slate-700">
+              <li class="flex gap-2 rtl:flex-row-reverse"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-primary-600"></span><span data-i18n="aboutPage.li1">Batching plants and curing systems for consistent concrete strength</span></li>
+              <li class="flex gap-2 rtl:flex-row-reverse"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-primary-600"></span><span data-i18n="aboutPage.li2">Steel reinforcement cages and lifting inserts per structural design</span></li>
+              <li class="flex gap-2 rtl:flex-row-reverse"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-primary-600"></span><span data-i18n="aboutPage.li3">Coordination with engineering offices for submittals and inspections</span></li>
+            </ul>
+          </div>
+          <div class="relative overflow-hidden rounded-2xl border border-slate-200 ring-1 ring-slate-900/5 card-3d">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=900&h=700&fit=crop" alt="" class="h-80 w-full object-cover lg:h-full lg:min-h-[22rem]" width="900" height="700" loading="lazy" decoding="async" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
+            <p class="absolute bottom-4 start-4 end-4 text-sm font-medium text-white" data-i18n="aboutPage.imageCaption">Production floor — pipes, manholes & barriers</p>
+          </div>
+        </div>
+        <div class="perspective-wrap mt-14 grid gap-6 md:grid-cols-2">
+          <div class="reveal card-3d rounded-2xl border border-slate-200 bg-white/95 p-8 shadow-lg backdrop-blur-sm">
+            <h3 class="text-xl font-bold text-slate-900" data-i18n="aboutPage.missionTitle">Mission</h3>
+            <p class="mt-3 leading-relaxed text-slate-600" data-i18n="aboutPage.missionBody">Deliver infrastructure-grade precast and pipe systems that meet specification, schedule, and safety—supported by responsive engineering and transparent communication.</p>
+          </div>
+          <div class="reveal card-3d rounded-2xl border border-slate-200 bg-white/95 p-8 shadow-lg backdrop-blur-sm" style="transition-delay:80ms">
+            <h3 class="text-xl font-bold text-slate-900" data-i18n="aboutPage.visionTitle">Vision</h3>
+            <p class="mt-3 leading-relaxed text-slate-600" data-i18n="aboutPage.visionBody">To be the partner of choice for municipalities, contractors, and consultants seeking dependable concrete infrastructure products across Jordan and the wider region.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="scroll-mt-24 border-t border-slate-200 bg-slate-100">
+      <div class="relative overflow-hidden bg-gradient-to-br from-primary-royal via-primary-900 to-slate-900 text-white">
+        <div class="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
+          <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl" data-i18n="contact.title">Contact & quotations</h2>
+          <p class="mt-4 max-w-2xl text-lg text-slate-200" data-i18n="contact.subtitle">Reach our commercial and technical team for BOQs, drawings, delivery schedules, and tender support.</p>
+        </div>
+      </div>
+      <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+        <div class="grid gap-10 lg:grid-cols-2 lg:gap-14">
+          <div class="card-3d rounded-2xl border border-slate-200 bg-white/95 p-6 shadow-xl ring-1 ring-slate-900/5 backdrop-blur-sm sm:p-8">
+            <h3 class="text-xl font-bold text-slate-900" data-i18n="contact.formTitle">Request information</h3>
+            <p class="mt-1 text-sm text-slate-500" data-i18n="contact.formHint">We typically respond within one business day.</p>
+            <p id="form-error" class="mt-4 hidden rounded-xl border border-red-200 bg-red-50 p-3 text-sm font-medium text-red-800" role="alert"></p>
+            <form id="contact-form" class="mt-6 space-y-5" novalidate>
+              <div>
+                <label for="contact-name" class="block text-sm font-semibold text-slate-700" data-i18n="contact.name">Full name</label>
+                <input type="text" id="contact-name" name="name" required autocomplete="name" class="mt-1.5 block w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-slate-900 shadow-inner transition focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30" />
+              </div>
+              <div>
+                <label for="contact-email-input" class="block text-sm font-semibold text-slate-700" data-i18n="contact.email">Work email</label>
+                <input type="email" id="contact-email-input" name="email" required autocomplete="email" class="mt-1.5 block w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-slate-900 shadow-inner transition focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30" />
+              </div>
+              <div>
+                <label for="contact-subject" class="block text-sm font-semibold text-slate-700" data-i18n="contact.subject">Subject / project</label>
+                <input type="text" id="contact-subject" name="subject" autocomplete="organization" class="mt-1.5 block w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-slate-900 shadow-inner transition focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30" />
+              </div>
+              <div>
+                <label for="contact-message" class="block text-sm font-semibold text-slate-700" data-i18n="contact.message">Message</label>
+                <textarea id="contact-message" name="message" rows="4" required class="mt-1.5 block w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-slate-900 shadow-inner transition focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30"></textarea>
+              </div>
+              <button type="submit" id="contact-submit-btn" class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-primary-royal px-6 py-3.5 text-base font-bold text-white shadow-lg transition hover:bg-primary-800 disabled:cursor-not-allowed disabled:opacity-60">
+                <span id="contact-submit-label" data-i18n="contact.send">Send message</span>
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+              </button>
+            </form>
+            <p id="form-success" class="mt-4 hidden rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm font-semibold text-emerald-800" data-i18n="contact.success">Thank you. Our team will contact you shortly.</p>
+            <div class="mt-8 flex flex-wrap gap-3 border-t border-slate-100 pt-6">
+              <a id="whatsapp-cta" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex flex-1 min-w-[140px] items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-3 text-sm font-bold text-white shadow-md transition hover:bg-emerald-500">
+                <span aria-hidden="true">💬</span><span data-i18n="contact.whatsapp">WhatsApp</span>
+              </a>
+              <a id="contact-phone-link" href="tel:+962795563364" class="inline-flex flex-1 min-w-[140px] items-center justify-center gap-2 rounded-xl border-2 border-primary-royal bg-white px-4 py-3 text-sm font-bold text-primary-royal transition hover:bg-primary-50">
+                <span aria-hidden="true">📞</span><span data-i18n="contact.callNow">Call now</span>
+              </a>
+            </div>
+          </div>
+          <div class="space-y-8">
+            <div class="card-3d rounded-2xl border border-slate-200 bg-white/95 p-6 shadow-lg backdrop-blur-sm sm:p-8">
+              <h3 class="text-lg font-bold text-slate-900" data-i18n="contact.infoTitle">Office & plant access</h3>
+              <ul class="mt-5 space-y-5 text-sm">
+                <li class="flex gap-3 rtl:flex-row-reverse">
+                  <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary-100 text-lg" aria-hidden="true">📍</span>
+                  <div class="min-w-0 flex-1 text-start">
+                    <p class="font-bold text-slate-900" data-i18n="contact.addressLabel">Address</p>
+                    <p class="mt-1 text-slate-600">
+                      <span data-i18n="location.addressLine1">Delta Cement Pipes Company</span><br />
+                      <span data-i18n="location.addressLine2">Amman, Jordan</span>
+                    </p>
+                  </div>
+                </li>
+                <li class="flex gap-3 rtl:flex-row-reverse">
+                  <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary-100 text-lg" aria-hidden="true">✉</span>
+                  <div class="min-w-0 flex-1 text-start">
+                    <p class="font-bold text-slate-900" data-i18n="contact.emailLabel">Email</p>
+                    <a id="contact-email-link" href="mailto:deltacementproducts@gmail.com" class="mt-1 block font-medium text-primary-royal hover:underline">deltacementproducts@gmail.com</a>
+                  </div>
+                </li>
+                <li class="flex gap-3 rtl:flex-row-reverse">
+                  <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary-100 text-lg" aria-hidden="true">📞</span>
+                  <div class="min-w-0 flex-1 text-start">
+                    <p class="font-bold text-slate-900" data-i18n="contact.phoneLabel">Phone</p>
+                    <a id="contact-phone-display" href="tel:+962795563364" class="mt-1 block text-lg font-bold text-primary-royal hover:underline">+962 795 563 364</a>
+                  </div>
+                </li>
+              </ul>
+              <a id="location-directions-link" href="https://www.google.com/maps/dir//31.9317072,35.9941256" target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-4 py-3 text-sm font-bold text-white transition hover:bg-slate-800 rtl:flex-row-reverse">
+                <svg class="h-5 w-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                <span data-i18n="location.getDirections">Get directions</span>
+              </a>
+            </div>
+            <div class="card-3d overflow-hidden rounded-2xl border border-slate-200 bg-white/95 shadow-xl ring-1 ring-slate-900/5 backdrop-blur-sm">
+              <div class="border-b border-slate-100 bg-slate-50 px-4 py-3">
+                <p class="text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="contact.mapTitle">Google Maps</p>
+              </div>
+              <div class="relative aspect-[16/11] min-h-[240px] w-full">
+                <iframe id="contact-map-iframe" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1693.0377555123928!2d35.9941256!3d31.9317072!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151b5f00373e8ea9%3A0xa0920167c4616e6a!2z2LTYsdmD2Kkg2K_ZhNiq2Kcg2YTZhNmF2YbYqtis2KfYqiDYp9mE2KfYs9mF2YbYqtmK2Yc!5e0!3m2!1sen!2sjo!4v1770567393499!5m2!1sen!2sjo" class="absolute inset-0 h-full w-full border-0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-i18n-attr="title" data-i18n-attr-key="a11y.mapEmbed" title="Office location map"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a id="whatsapp-float" href="#" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 start-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-emerald-500 text-2xl text-white shadow-2xl shadow-emerald-900/40 transition hover:scale-110 hover:bg-emerald-400 focus:outline-none focus:ring-4 focus:ring-emerald-300/50" data-i18n-attr="aria-label" data-i18n-attr-key="a11y.whatsappFloat" aria-label="WhatsApp">💬</a>
+  <button type="button" id="scroll-top-btn" class="fixed bottom-6 end-6 z-50 hidden h-12 w-12 inline-flex items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-xl transition hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-primary-500/40" data-i18n-attr="aria-label" data-i18n-attr-key="a11y.scrollTop" aria-label="Back to top">
+    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/></svg>
+  </button>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800 bg-slate-950 text-slate-400" role="contentinfo">
+    <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8">
+        <div class="lg:col-span-4">
+          <a href="#home" class="brand-lockup inline-flex items-center gap-2.5 text-lg font-bold text-white">
+            <span class="brand-mark brand-mark--sm" aria-hidden="true">
+              <img src="./logo.png" alt="" width="36" height="36" decoding="async" />
+            </span>
+            <span class="brand-name" data-i18n="nav.brand">Delta Cement Pipes Company</span>
+          </a>
+          <p class="mt-4 max-w-sm text-sm leading-relaxed" data-i18n="footer.summary">Industrial manufacturer of reinforced concrete pipes, manholes, barriers, box culverts, and precast infrastructure solutions for Jordan.</p>
+        </div>
+        <div class="lg:col-span-2">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="footer.quickLinks">Explore</h3>
+          <ul class="mt-4 space-y-2">
+            <li><a href="#home" class="text-sm text-slate-300 hover:text-white" data-i18n="nav.home">Home</a></li>
+            <li><a href="#profile" class="text-sm text-slate-300 hover:text-white" data-i18n="nav.profile">Company profile</a></li>
+            <li><a href="#products" class="text-sm text-slate-300 hover:text-white" data-i18n="nav.products">Products</a></li>
+            <li><a href="#projects" class="text-sm text-slate-300 hover:text-white" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="#contact" class="text-sm text-slate-300 hover:text-white" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="footer.productsTitle">Products</h3>
+          <ul class="mt-4 space-y-2">
+            <li><a href="#products" class="text-sm text-slate-300 hover:text-white" data-i18n="footer.linkRcp">Reinforced concrete pipes</a></li>
+            <li><a href="#products" class="text-sm text-slate-300 hover:text-white" data-i18n="footer.linkNrcp">Non-reinforced pipes</a></li>
+            <li><a href="#products" class="text-sm text-slate-300 hover:text-white" data-i18n="footer.linkManhole">Manholes</a></li>
+            <li><a href="#products" class="text-sm text-slate-300 hover:text-white" data-i18n="footer.linkCulvert">Culverts</a></li>
+            <li><a href="#products" class="text-sm text-slate-300 hover:text-white" data-i18n="footer.linkBarrier">Concrete barriers</a></li>
+            <li><a href="#products" class="text-sm text-slate-300 hover:text-white" data-i18n="footer.linkKerb">Kerbstones</a></li>
+            <li><a href="#products" class="text-sm text-slate-300 hover:text-white" data-i18n="footer.linkTile">Concrete tiles</a></li>
+            <li><a href="#products" class="text-sm text-slate-300 hover:text-white" data-i18n="footer.linkHomeconn">Home connection units</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="footer.contact">Contact</h3>
+          <p class="mt-4 text-sm leading-relaxed text-slate-300">
+            <span data-i18n="location.addressLine1">Delta Cement Pipes Company</span><br />
+            <span data-i18n="location.addressLine2">Amman, Jordan</span>
+          </p>
+          <a id="footer-email-link" href="mailto:deltacementproducts@gmail.com" class="mt-3 block text-sm font-medium text-sky-400 hover:text-sky-300">deltacementproducts@gmail.com</a>
+          <a id="footer-phone-link" href="tel:+962795563364" class="mt-2 block text-sm font-medium text-sky-400 hover:text-sky-300">+962 795 563 364</a>
+          <p class="mt-4 text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="footer.follow">Social</p>
+          <div class="mt-2 flex gap-2">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-slate-700 px-3 py-1.5 text-xs font-semibold text-slate-300 hover:border-slate-500 hover:text-white" data-i18n="footer.socialFacebook" aria-label="Facebook">Facebook</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-slate-700 px-3 py-1.5 text-xs font-semibold text-slate-300 hover:border-slate-500 hover:text-white" data-i18n="footer.socialLinkedin" aria-label="LinkedIn">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+      <div class="mt-12 border-t border-slate-800 pt-8 text-center text-xs text-slate-500 sm:flex sm:items-center sm:justify-between sm:text-start">
+        <p>© <span id="footer-year"></span> <span data-i18n="footer.companyName">Delta Cement Pipes Company</span>. <span data-i18n="footer.rights">All rights reserved.</span></p>
+        <p class="mt-2 sm:mt-0" data-i18n="footer.legal">ISO-oriented processes · Tender-ready documentation</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="product-modal" class="fixed inset-0 z-[60] hidden max-h-[100dvh] items-center justify-center overflow-y-auto p-4 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal-backdrop" class="absolute inset-0 bg-slate-950/70 backdrop-blur-md"></div>
+    <div id="product-modal-panel" class="relative my-auto flex max-h-[min(92vh,900px)] w-full max-w-2xl flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white text-start shadow-2xl ring-1 ring-slate-900/10">
+      <div class="sticky top-0 z-10 flex items-center justify-between gap-3 border-b border-slate-100 bg-gradient-to-r from-slate-50 to-white px-4 py-3 rtl:flex-row-reverse">
+        <p class="min-w-0 text-xs font-bold uppercase tracking-wider text-primary-600" data-i18n="products.modalKicker">Product sheet</p>
+        <button type="button" id="modal-close" class="shrink-0 rounded-lg p-2 text-slate-500 transition hover:bg-slate-100 hover:text-slate-800" data-i18n-attr="aria-label" data-i18n-attr-key="a11y.closeDialog" aria-label="Close dialog">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="modal-content" class="min-h-0 flex-1 overflow-y-auto overscroll-contain p-6 sm:p-8"></div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * Site configuration — single source for legal name & contact (used with translations).
+     */
+    const SITE_CONFIG = {
+      companyNameEn: "Delta Cement Pipes Company",
+      companyNameAr: "شركة دلتا للأنابيب الإسمنتية",
+      titleSuffixEn: "Delta Cement Pipes Company | Infrastructure & Precast",
+      titleSuffixAr: "شركة دلتا للأنابيب الإسمنتية | البنية التحتية",
+      email: "deltacementproducts@gmail.com",
+      phoneTel: "+962795563364",
+      phoneDisplay: "+962 795 563 364",
+      whatsappUrl: "https://wa.me/962795563364",
+      mapsDirectionsUrl: "https://www.google.com/maps/dir//31.9317072,35.9941256",
+      metaDescEn: "Since 1982 — Delta Cement Pipes Company: reinforced and non-reinforced concrete pipes, manholes, culverts, barriers, kerbstones, tiles, home connections, and precast infrastructure for Jordan.",
+      metaDescAr: "منذ 1982 — شركة دلتا للأنابيب الإسمنتية: أنابيب خرسانية مسلحة وغير مسلحة، مناهل، كولفرت، حواجز، بردورات، بلاط، وصلات منازل، ومسبق للبنية التحتية في الأردن."
+    };
+
+    const PRODUCTS = [
+      { id: "1", category: "rcp", image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=700&h=500&fit=crop", price: "—", en: { title: "Reinforced Concrete Pipes", description: "Steel-reinforced circular concrete pipes for drainage, sewerage, and irrigation networks—engineered for buried service and site handling.", currencyLabel: "Quote", specifications: ["Diameters and classes per BOQ / drawings", "Joint systems as specified (gasketed or tongue-and-groove)", "Lift inserts and handling details coordinated with site logistics", "Manufacturing aligned with Jordanian and referenced international standards", "Typical use: ministry, Water Authority, municipal, and GAM infrastructure programmes"] }, ar: { title: "أنابيب خرسانية مسلحة", description: "أنابيب خرسانية دائرية مسلحة لشبكات التصريف والصرف والري—مصممة للخدمة المدفونة والمناولة في الموقع.", currencyLabel: "عرض سعر", specifications: ["الأقطار والفئات حسب جداول الكميات والرسومات", "أنظمة وصل حسب التحديد (مانعة أو لسان وأخدود)", "تنسيق خطاطيف الرفع وتفاصيل المناولة مع لوجستيات الموقع", "إنتاج بما يتوافق مع المواصفات الأردنية والمعايير الدولية المرجعية", "استخدام نموذجي: مشاريع الوزارات وهيئة المياه والبلديات وأمانة عمان الكبرى"] } },
+      { id: "2", category: "nrcp", image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=700&h=500&fit=crop", price: "—", en: { title: "Non-Reinforced Concrete Pipes", description: "Plain concrete pipes for gravity-flow applications where reinforcement is not required by design—produced with consistent dimensional control.", currencyLabel: "Quote", specifications: ["Sizes and laying lengths per project schedule", "Suitable for low-pressure gravity networks", "Jointing details coordinated with consultant drawings", "Quality checks on dimensions and finish", "Applications: storm and ancillary drainage works"] }, ar: { title: "أنابيب خرسانية غير مسلحة", description: "أنابيب خرسانية عادية لتطبيقات الجريان بالجاذبية حيث لا يتطلب التصميم التسليح—بإنتاج ضابط للأبعاد.", currencyLabel: "عرض سعر", specifications: ["المقاسات وأطوال التركيب حسب جدول المشروع", "مناسبة لشبكات منخفضة الضغط بالجاذبية", "تنسيق تفاصيل الوصل مع رسومات الاستشاري", "فحوص جودة للأبعاد والتشطيب", "تطبيقات: تصريف الأمطار والأعمال المساعدة"] } },
+      { id: "3", category: "manhole", image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=700&h=500&fit=crop", price: "—", en: { title: "Precast Concrete Manholes", description: "Modular manhole components—bases, risers, cones, and accessories—for sewer, storm, and utility access with repeatable factory quality.", currencyLabel: "Quote", specifications: ["Water-tight jointing options where specified", "Steps, inserts, and openings coordinated with drawings", "Cover and frame interfaces aligned to authority requirements", "Shop documentation for submittal packages", "Used across municipalities and public-sector networks"] }, ar: { title: "مناهل خرسانية مسبقة الصب", description: "مكونات مناهل معيارية—قواعد وأجزاء علوية ومخاريط وملحقات—للصرف والأمطار ووصول المرافق بجودة مصنع متكررة.", currencyLabel: "عرض سعر", specifications: ["خيارات وصل مانع للماء عند التحديد", "درجات ومداخل وفتحات حسب الرسومات", "تنسيق واجهات الغطاء والإطار مع متطلبات الجهات", "وثائق ورشة لحزم التقديم", "استخدام واسع في الشبكات البلدية والقطاع العام"] } },
+      { id: "4", category: "culvert", image: "https://images.unsplash.com/photo-1590644365607-1c5a38fc42e8?w=700&h=500&fit=crop", price: "—", en: { title: "Concrete Culverts", description: "Precast culvert units for wadi crossings, road underpasses, and storm conveyance—produced for structural performance and rapid site placement.", currencyLabel: "Quote", specifications: ["Span, rise, and wall thickness per structural design", "Jointing and waterproofing details as specified", "Coordination with headwalls, wing walls, and cut-offs", "Lifting and bedding guidance for contractors", "Infrastructure and highway-related applications"] }, ar: { title: "كولفرت خرساني", description: "وحدات كولفرت مسبقة الصب لعبور الأودية وتحت الطرق وتصريف الأمطار—بأداء إنشائي وتثبيت سريع في الموقع.", currencyLabel: "عرض سعر", specifications: ["الفتحة والارتفاع وسماكة الجدار حسب التصميم الإنشائي", "تفاصيل الوصل والعزل المائي حسب التحديد", "تنسيق مع الجدران الرأسية والجناحية وقطع التعرية", "إرشادات الرفع والأساس للمقاولين", "تطبيقات الطرق والبنية التحتية"] } },
+      { id: "5", category: "barrier", image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700&h=500&fit=crop", price: "—", en: { title: "Concrete Barriers", description: "Precast concrete safety barriers for highways, arterials, and work zones—robust units for delineation and vehicle containment.", currencyLabel: "Quote", specifications: ["Geometry and connection details per project specification", "Anchor and tie-down interfaces as required", "Lifting points for efficient deployment", "Surface finish options for visibility and durability", "Typical supply to road and municipal programmes"] }, ar: { title: "حواجز خرسانية", description: "حواجز أمان خرسانية مسبقة الصب للطرق السريعة والشوارع الرئيسية ومناطق العمل—وحدات قوية للتسييج والاحتواء.", currencyLabel: "عرض سعر", specifications: ["الهندسة وتفاصيل الوصل حسب مواصفات المشروع", "واجهات تثبيت أرضي عند الحاجة", "نقاط رفع لنشر فعال", "خيارات تشطيب للرؤية والمتانة", "توريد نموذجي لبرامج الطرق والبلديات"] } },
+      { id: "6", category: "kerb", image: "https://images.unsplash.com/photo-1590674899484-d5640e854abe?w=700&h=500&fit=crop", price: "—", en: { title: "Kerbstones", description: "Precast concrete kerbs for carriageway definition, channels, and landscaped edges—consistent profiles for road and urban works.", currencyLabel: "Quote", specifications: ["Profiles and lengths per municipal or consultant drawings", "Durable mixes for abrasion and weather exposure", "Batch consistency for straight runs and radii", "Coordination with paving and drainage interfaces", "Urban renewal and roadway packages"] }, ar: { title: "بردورات (أرصفة جانبية)", description: "بردورات خرسانية مسبقة الصب لتحديد مسار الطرق والقنوات والحواف المنسقة—بملامح متسقة لأعمال الطرق والمدن.", currencyLabel: "عرض سعر", specifications: ["الملامح والأطوال حسب رسومات البلدية أو الاستشاري", "خلطات متينة للبري والتعرض للطقس", "اتساق الدفعات للمسارات المستقيمة والمنحنيات", "تنسيق مع الرصف وواجهات التصريف", "حزم تجديد حضري وطرقي"] } },
+      { id: "7", category: "tile", image: "https://images.unsplash.com/photo-1452860607697-51293209d940?w=700&h=500&fit=crop", price: "—", en: { title: "Concrete Tiles", description: "Industrial and civil paving tiles produced as precast units for yards, walkways, and utility areas where robust concrete wear surfaces are required.", currencyLabel: "Quote", specifications: ["Thickness and format per BOQ", "Surface texture options for slip resistance", "Colour and finish per project where applicable", "Volume production with dimensional checks", "Industrial, utility, and municipal hardstanding"] }, ar: { title: "بلاط خرساني", description: "بلاط paving صناعي ومدني كوحدات مسبقة الصب للساحات والممرات والمناطق الخدمية حيث يلزم سطح خرساني متين.", currencyLabel: "عرض سعر", specifications: ["السماكة والشكل حسب جداول الكميات", "خيارات نسيج السطح لمقاومة الانزلاق", "اللون والتشطيب حسب المشروع عند الاقتضاء", "إنتاج بحجم مع فحوص أبعاد", "أسطح صناعية وخدمية وبلدية"] } },
+      { id: "8", category: "homeconn", image: "https://images.unsplash.com/photo-1504309092620-4d0ec726efa4?w=700&h=500&fit=crop", price: "—", en: { title: "Home Connection Units", description: "Precast elements for residential utility connections—supporting organised tie-ins to mains for water and drainage networks.", currencyLabel: "Quote", specifications: ["Layouts coordinated with network owner requirements", "Access and cover arrangements for maintenance", "Compatible with standard pipe sizes used on site", "Quality-controlled factory casting", "Residential subdivision and utility extension works"] }, ar: { title: "وحدات وصل المنازل", description: "عناصر مسبقة الصب لوصلات المرافق السكنية—لدعم الربط المنظم بالشبكات الرئيسية للمياه والصرف.", currencyLabel: "عرض سعر", specifications: ["مخططات حسب متطلبات مالك الشبكة", "تنسيق الوصول والأغطية للصيانة", "متوافقة مع مقاسات الأنابيع المعتادة في الموقع", "صب مصنعي بمراقبة جودة", "تجزئة سكنية وتمديدات مرافق"] } }
+    ];
+
+    const PROJECTS = [
+      { image: "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?w=800&h=520&fit=crop", title: "Ministry & public authority programmes", titleAr: "برامج الوزارات والجهات العامة", loc: "National infrastructure", locAr: "بنية تحتية وطنية", desc: "Supply of pipes, manholes, culverts, barriers, kerbs, and related precast for government-led infrastructure packages.", descAr: "توريد أنابيب ومناهل وكولفرت وحواجز وبردورات ومسبق مرتبط لحزم البنية التحتية بقيادة القطاع العام." },
+      { image: "https://images.unsplash.com/photo-1590674899484-d5640e854abe?w=800&h=520&fit=crop", title: "Water Authority & utility networks", titleAr: "هيئة المياه وشبكات المرافق", loc: "Water and wastewater", locAr: "مياه وصرف صحي", desc: "Concrete pipe systems and access structures aligned to utility owner specifications for transmission and distribution works.", descAr: "أنظمة أنابيب خرسانية وهياكل وصول بما يتوافق مع مواصفات مالك الشبكة لأعمال النقل والتوزيع." },
+      { image: "https://images.unsplash.com/photo-1519817914152-22d216bb9170?w=800&h=520&fit=crop", title: "Municipal road and drainage works", titleAr: "أعمال بلدية للطرق والتصريف", loc: "Municipalities across Jordan", locAr: "بلديات في أنحاء الأردن", desc: "Kerbstones, barriers, tiles, and drainage products for urban renewal, arterials, and local catchment upgrades.", descAr: "بردورات وحواجز وبلاط ومنتجات تصريف لتجديد حضري وشوارع رئيسية وتحسين التقاطعات المحلية." },
+      { image: "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=800&h=520&fit=crop", title: "Greater Amman Municipality (GAM) scope", titleAr: "نطاق أمانة عمان الكبرى", loc: "Capital area works", locAr: "أعمال منطقة العاصمة", desc: "Precast infrastructure elements supplied for capital-area programmes where Amman’s road and utility standards apply.", descAr: "عناصر بنية تحتية مسبقة الصب موردة لبرامج منطقة العاصمة حيث تنطبق معايير الطرق والمرافق في عمان." }
+    ];
+
+    const MANUFACTURING_STEPS = [
+      { icon: "📋", en: { title: "Raw material inspection", body: "Cement, aggregates, and steel are checked on receipt before entering batching and cage preparation." }, ar: { title: "فحص المواد الأولية", body: "يتم فحص الإسمنت والركام والحديد عند الاستلام قبل الدخول إلى الخلط وتجهيز الأقفاص." } },
+      { icon: "🔩", en: { title: "Steel reinforcement preparation", body: "Reinforcement cages and inserts are fabricated to structural drawings for reinforced products." }, ar: { title: "تجهيز التسليح", body: "تُصنع أقفاص التسليح والمداخل حسب الرسومات الإنشائية للمنتجات المسلحة." } },
+      { icon: "🏗", en: { title: "Mold preparation", body: "Moulds and forms are set out for pipes, manholes, culverts, and custom precast geometries." }, ar: { title: "تجهيز القوالب", body: "تُجهّز القوالب للأنابيب والمناهل والكولفرت والأشكال المسبقة المخصصة." } },
+      { icon: "⚗", en: { title: "Concrete mixing", body: "Proportioning is controlled to meet specified concrete grades for each product line." }, ar: { title: "خلط الخرسانة", body: "يُضبط التجانس لتحقيق درجات الخرسانة المحددة لكل خط إنتاج." } },
+      { icon: "📐", en: { title: "Casting & vibration", body: "Concrete is placed and compacted to achieve dense, uniform sections before curing." }, ar: { title: "الصب والاهتزاز", body: "تُوضع الخرسانة وترصّص لتحقيق مقاطع كثيفة ومتجانسة قبل المعالجة." } },
+      { icon: "🌡", en: { title: "Curing process", body: "Controlled curing supports strength development and dimensional stability prior to release." }, ar: { title: "المعالجة", body: "معالجة مضبوطة لدعم نمو المقاومة واستقرار الأبعاد قبل الإطلاق." } },
+      { icon: "✓", en: { title: "Quality inspection", body: "Dimensional, surface, and workmanship checks are performed before laboratory sampling." }, ar: { title: "فحص الجودة", body: "فحوص أبعاد وسطح وحرفية قبل أخذ العينات للمختبر." } },
+      { icon: "🔬", en: { title: "Laboratory testing", body: "Tests such as compression, absorption, and load-related checks are conducted per project requirements and RSS coordination where specified." }, ar: { title: "الفحص المخبري", body: "تُجرى اختبارات الضغط والامتصاص والأحمال حسب متطلبات المشروع وتنسيق RSS عند التحديد." } },
+      { icon: "🚛", en: { title: "Storage & delivery", body: "Finished units are staged, documented, and dispatched to align with site programmes and lifting plans." }, ar: { title: "التخزين والتسليم", body: "تُخزّن الوحدات الجاهزة وتوثّق وترسل بما يتوافق مع برامج الموقع وخطط الرفع." } }
+    ];
+
+    const LAB_TESTS = [
+      { icon: "🧱", key: "compression", en: { title: "Compression strength tests", body: "Cube and core-related verification of concrete strength classes specified for the product." }, ar: { title: "اختبارات مقاومة الضغط", body: "التحقق من فئات مقاومة الخرسانة المحددة للمنتج عبر مكعبات أو عينات ذات صلة." } },
+      { icon: "💧", key: "absorption", en: { title: "Water absorption tests", body: "Absorption and density-related checks supporting durability expectations in buried service." }, ar: { title: "اختبارات امتصاص الماء", body: "فحوص امتصاص وكثافة لدعم متطلبات المتانة في الخدمة المدفونة." } },
+      { icon: "⬡", key: "pipeLoad", en: { title: "Pipe load tests", body: "Load and structural performance checks for reinforced and non-reinforced pipe classes per employer specification." }, ar: { title: "اختبارات أحمال الأنابيب", body: "فحوص أحمال وأداء إنشائي لفئات الأنابيب المسلحة وغير المسلحة حسب مواصفات صاحب العمل." } },
+      { icon: "📊", key: "concreteQ", en: { title: "Concrete quality tests", body: "Slump, proportioning records, and batch consistency aligned to Jordanian practice and project QA plans." }, ar: { title: "اختبارات جودة الخرسانة", body: "هبوط وسجلات تجانس واتساق الدفعات بما يتوافق مع الممارسة الأردنية وخطط ضمان الجودة." } },
+      { icon: "🔗", key: "reinf", en: { title: "Reinforcement tests", body: "Verification of steel grade, placement, and cover for reinforced pipe and precast elements." }, ar: { title: "اختبارات التسليح", body: "التحقق من درجة الحديد والوضع والغطاء للأنابيب المسلحة والمسبق." } },
+      { icon: "🛡", key: "durability", en: { title: "Durability tests", body: "Supplementary tests when specifications require extended performance verification." }, ar: { title: "اختبارات المتانة", body: "اختبارات إضافية عندما تتطلب المواصفات تحققاً موسعاً للأداء." } }
+    ];
+
+    const TECH_PIPE_ROWS = [
+      { paramEn: "Nominal diameter", paramAr: "القطر الاسمي", rcp: "Per BOQ / drawing schedule", nrcp: "Per BOQ / drawing schedule", std: "Jordanian + contract references" },
+      { paramEn: "Wall thickness", paramAr: "سماكة الجدار", rcp: "Per structural class", nrcp: "Per product schedule", std: "As specified" },
+      { paramEn: "Length / joint type", paramAr: "الطول / نوع الوصل", rcp: "Per drawing (gasket / tongue-and-groove)", nrcp: "Per drawing", std: "Employer detail" },
+      { paramEn: "Concrete grade", paramAr: "درجة الخرسانة", rcp: "Per specification", nrcp: "Per specification", std: "Not substituted without approval" },
+      { paramEn: "Load / class", paramAr: "الحمل / الفئة", rcp: "Per design & site conditions", nrcp: "Gravity networks as designed", std: "BS / ASTM when cited" }
+    ];
+
+    const TECH_PRECAST_ROWS = [
+      { paramEn: "Manhole / culvert geometry", paramAr: "هندسة المناهل / الكولفرت", manhole: "Modular per drawing", culvert: "Span & rise per design", std: "Jordanian codes" },
+      { paramEn: "Wall thickness", paramAr: "سماكة الجدار", manhole: "Per structural design", culvert: "Per structural design", std: "Consultant BOQ" },
+      { paramEn: "Concrete grade", paramAr: "درجة الخرسانة", manhole: "Per specification", culvert: "Per specification", std: "Project-specific" },
+      { paramEn: "Reinforcement", paramAr: "التسليح", manhole: "Per structural schedule", culvert: "Per structural schedule", std: "BS / ASTM when cited" },
+      { paramEn: "Accessories", paramAr: "الملحقات", manhole: "Steps, openings, covers coordinated", culvert: "Joints & waterproofing as specified", std: "Submittal package" }
+    ];
+
+    const CLIENT_SECTORS = [
+      { key: "clients.ministry", abbr: "GOV" },
+      { key: "clients.water", abbr: "WA" },
+      { key: "clients.municipal", abbr: "MUN" },
+      { key: "clients.gam", abbr: "GAM" },
+      { key: "clients.contractors", abbr: "EPC" },
+      { key: "clients.consultants", abbr: "ENG" }
+    ];
+
+    const TRANSLATIONS = {
+      en: {
+        "nav.skip": "Skip to content",
+        "nav.brand": SITE_CONFIG.companyNameEn,
+        "nav.home": "Home",
+        "nav.products": "Products",
+        "nav.projects": "Projects",
+        "nav.certifications": "Standards & quality",
+        "nav.why": "Why us",
+        "nav.about": "About",
+        "nav.contact": "Contact",
+        "nav.location": "Location",
+        "nav.profile": "Company profile",
+        "nav.process": "Manufacturing",
+        "nav.technical": "Technical data",
+        "nav.laboratory": "Lab results",
+        "profile.overline": "Corporate profile",
+        "profile.title": "Delta Cement Pipes Company",
+        "profile.subtitle": "Jordanian manufacturer of concrete pipes and precast infrastructure since 1982 — serving government programmes, utilities, municipalities, and major contractors.",
+        "profile.historyTitle": "Company history",
+        "profile.historyBody": "Established in 1982, Delta Cement Pipes Company has grown as a dedicated producer of reinforced and non-reinforced concrete pipes, manholes, culverts, barriers, kerbstones, concrete tiles, home connection systems, and supporting precast elements for national infrastructure.",
+        "profile.expertiseTitle": "Manufacturing expertise",
+        "profile.expertiseBody": "Our work is centred on repeatable factory processes, engineering supervision on the production floor, and quality systems that support tender documentation and consultant submittals.",
+        "profile.capacityTitle": "Factory capabilities & capacity",
+        "profile.capacityBody": "Automated and semi-automated lines support high-volume pipe and precast production with staging yards, lifting equipment, and dispatch coordination for programme-scale deliveries. Output is scheduled against BOQs and employer milestones.",
+        "profile.specializationTitle": "Infrastructure specialization",
+        "profile.specializationBody": "We supply buried pipe networks, access structures, road safety elements, and urban hardstanding products for drainage, sewerage, storm water, and utility corridors across Jordan.",
+        "profile.supervisionTitle": "Engineering supervision",
+        "profile.supervisionBody": "Technical staff coordinate reinforcement detailing, mould setup, concrete proportioning, curing regimes, and release criteria in line with project specifications and referenced standards.",
+        "profile.qcTitle": "Quality control systems",
+        "profile.qcBody": "Incoming material checks, in-process dimensional verification, cube sampling, and finished-product inspection provide traceability suitable for public-sector and utility employers.",
+        "profile.standardsTitle": "Manufacturing standards",
+        "profile.standardsBody": "Production is aligned with Jordanian requirements and with British and American standards when cited in contract documents.",
+        "profile.reputationTitle": "Market reputation",
+        "profile.reputationBody": "The company is positioned as a long-standing industrial supplier for ministry programmes, Water Authority networks, municipal authorities, Greater Amman Municipality (GAM) works, and contractor-led infrastructure packages.",
+        "profile.clientsTitle": "Who we serve",
+        "profile.c1": "Government ministries & public authorities",
+        "profile.c2": "Water Authority & utility owners",
+        "profile.c3": "Municipalities nationwide",
+        "profile.c4": "Greater Amman Municipality (GAM)",
+        "profile.c5": "Consultants & engineering offices",
+        "profile.c6": "Infrastructure & EPC contractors",
+        "process.overline": "Industrial workflow",
+        "process.title": "Manufacturing process",
+        "process.subtitle": "Controlled stages from material acceptance through laboratory verification, storage, and dispatch — designed for specification-driven infrastructure production.",
+        "lab.overline": "Quality assurance",
+        "lab.title": "Laboratory test results",
+        "lab.subtitle": "Documented testing and quality assurance aligned with Jordanian practice and Royal Scientific Society (RSS) protocols where project requirements specify independent verification.",
+        "lab.rssBadge": "RSS coordination where specified",
+        "lab.jordanBadge": "Jordanian standards orientation",
+        "lab.qaBadge": "Quality-controlled manufacturing",
+        "lab.disclaimer": "Specific test values and certificates are issued per project and product batch. Request official reports for tender submittals.",
+        "lab.requestBtn": "Request test documentation",
+        "lab.downloadHint": "PDF reports available on request",
+        "tech.overline": "Engineering data",
+        "tech.title": "Technical specifications",
+        "tech.subtitle": "Parameters are manufactured to employer BOQs, consultant drawings, and referenced standards — confirm exact diameters, classes, and grades with our technical team.",
+        "tech.table1Title": "Concrete pipes — typical scope",
+        "tech.table2Title": "Precast elements — typical scope",
+        "tech.colParameter": "Parameter",
+        "tech.colRcp": "Reinforced pipes",
+        "tech.colNrcp": "Non-reinforced pipes",
+        "tech.colManhole": "Manholes",
+        "tech.colCulvert": "Culverts",
+        "tech.colStandard": "Referenced standards",
+        "projects.clientsTitle": "Clients & sectors",
+        "projects.clientsSubtitle": "Long-term supply relationships across public infrastructure, utilities, and contractor programmes.",
+        "clients.ministry": "Ministries",
+        "clients.water": "Water Authority",
+        "clients.municipal": "Municipalities",
+        "clients.gam": "GAM",
+        "clients.contractors": "Contractors",
+        "clients.consultants": "Consultants",
+        "hero.kicker": "Concrete pipes & precast infrastructure since 1982",
+        "hero.bgAlt": "Delta Cement Pipes factory — industrial precast and pipe production",
+        "hero.headline": "Leading concrete pipe & infrastructure solutions since 1982",
+        "hero.subhead": SITE_CONFIG.companyNameEn,
+        "hero.lead": "Reinforced and non-reinforced concrete pipes, manholes, culverts, barriers, kerbstones, concrete tiles, home connection systems, and precast infrastructure—manufactured for Jordanian utilities, municipalities, and major contractors.",
+        "hero.ctaProducts": "View products",
+        "hero.ctaQuote": "Request quotation",
+        "hero.title": "Built to last",
+        "hero.description": "High-quality concrete pipes, manholes, barriers, and precast concrete solutions for infrastructure and construction projects.",
+        "hero.ctaContact": "Get in touch",
+        "stats.sectionTitle": "Company milestones",
+        "stats.foundedValue": "1982",
+        "stats.foundedLabel": "Year founded",
+        "stats.experienceLabel": "Years of manufacturing experience",
+        "stats.volumeHeadline": "Thousands",
+        "stats.volumeLabel": "Concrete products manufactured over decades",
+        "stats.trustHeadline": "Public sector & utilities",
+        "stats.trustLabel": "Trusted supplier for ministry, Water Authority, municipal, and Greater Amman Municipality (GAM) programmes",
+        "products.overline": "Factory product range",
+        "products.title": "Concrete pipes & precast for national infrastructure",
+        "products.subtitle": "Production aligned with our catalogue: reinforced and non-reinforced pipes, manholes, culverts, barriers, kerbstones, tiles, home connections, and supporting precast—engineered for specifications, standards, and site logistics.",
+        "products.modalKicker": "Product sheet",
+        "products.viewDetails": "View details",
+        "products.specs": "Specifications and details",
+        "filter.all": "All",
+        "filter.rcp": "Reinforced pipes",
+        "filter.nrcp": "Non-reinforced pipes",
+        "filter.manhole": "Manholes",
+        "filter.culvert": "Culverts",
+        "filter.barrier": "Barriers",
+        "filter.kerb": "Kerbstones",
+        "filter.tile": "Concrete tiles",
+        "filter.homeconn": "Home connections",
+        "projects.overline": "Markets we serve",
+        "projects.title": "Infrastructure programmes",
+        "projects.subtitle": "Our products support ministry-led works, Water Authority networks, municipalities across Jordan, and Greater Amman Municipality (GAM) projects—where documented quality and schedule matter.",
+        "cert.overline": "Standards & quality",
+        "cert.title": "Standards & quality assurance",
+        "cert.subtitle": "Manufacturing is organised around Jordanian requirements and referenced British and American standards, with systematic quality control through production.",
+        "cert.card1Title": "Jordanian standards",
+        "cert.card1Body": "Production and documentation aligned to Jordanian codes and tender requirements for public infrastructure and utilities.",
+        "cert.card2Title": "British standards (BS)",
+        "cert.card2Body": "Where projects reference BS specifications, materials and dimensional controls follow the cited standard and consultant submittals.",
+        "cert.card3Title": "American standards (ASTM / AASHTO)",
+        "cert.card3Body": "When employers specify US-referenced standards, applicable requirements are incorporated into QC checks and product release documentation.",
+        "cert.card4Title": "Quality-controlled manufacturing",
+        "cert.card4Body": "Systematic batching, curing, dimensional verification, and traceability across automated and semi-automated production lines.",
+        "why.overline": "Why partner with us",
+        "why.title": "Government-contractor grade manufacturing",
+        "why.f1Title": "Since 1982 — deep sector experience",
+        "why.f1Body": "Long-running production of pipes, manholes, culverts, barriers, kerbstones, tiles, and home-connection systems for Jordan’s infrastructure sector.",
+        "why.f2Title": "Engineering-led quality",
+        "why.f2Body": "Work is executed against Jordanian requirements and referenced British and American standards, with QC integrated into automated and semi-automated lines.",
+        "why.f3Title": "Major programme readiness",
+        "why.f3Body": "Trusted supply chain positioning for ministry works, Water Authority programmes, municipalities, and Greater Amman Municipality (GAM) projects.",
+        "why.f4Title": "Coordinated logistics",
+        "why.f4Body": "Staging and delivery aligned to contractor schedules on large public packages.",
+        "why.f5Title": "Automated production systems",
+        "why.f5Body": "Consistent geometry and throughput across modern equipment for high-volume infrastructure items.",
+        "why.f6Title": "Transparent communication",
+        "why.f6Body": "Commercial and technical teams support BOQs, drawings, and tender documentation with clear handover to site teams.",
+        "aboutPage.overline": "Manufacturing since 1982",
+        "aboutPage.title": "About Delta Cement Pipes Company",
+        "aboutPage.tagline": "Founded in 1982, Delta Cement Pipes Company specialises in reinforced and non-reinforced concrete pipes, manholes, culverts, concrete barriers, kerbstones, concrete tiles, home connection systems, and precast concrete infrastructure products for Jordan.",
+        "aboutPage.historyTitle": "Infrastructure expertise & plant capabilities",
+        "aboutPage.historyBody": "Our manufacturing programme is built for national infrastructure: automated and semi-automated production, engineering-controlled quality, and logistics suited to ministry, Water Authority, municipal, and Greater Amman Municipality (GAM) project environments.",
+        "aboutPage.li1": "Reinforced and non-reinforced pipe lines with dimensional and materials discipline",
+        "aboutPage.li2": "Precast manholes, culverts, barriers, kerbstones, tiles, and home-connection units from factory-controlled processes",
+        "aboutPage.li3": "Compliance orientation to Jordanian standards and referenced British and American standards as specified by employers and consultants",
+        "aboutPage.imageCaption": "Industrial production: pipes, manholes, barriers, and precast infrastructure",
+        "aboutPage.missionTitle": "Mission",
+        "aboutPage.missionBody": "Deliver dependable concrete pipe and precast infrastructure products that meet specification, schedule, and safety expectations—supported by engineering discipline and transparent communication.",
+        "aboutPage.visionTitle": "Vision",
+        "aboutPage.visionBody": "To remain a trusted Jordanian manufacturer for public-sector utilities, municipalities, contractors, and consultants who require quality-controlled concrete infrastructure at national scale.",
+        "contact.title": "Contact and quotations",
+        "contact.subtitle": "Reach our commercial and technical team for BOQs, drawings, delivery schedules, and tender support.",
+        "contact.formTitle": "Request information",
+        "contact.formHint": "We typically respond within one business day.",
+        "contact.name": "Full name",
+        "contact.email": "Work email",
+        "contact.subject": "Subject or project",
+        "contact.message": "Message",
+        "contact.send": "Send message",
+        "contact.success": "Thank you. Our team will contact you shortly.",
+        "contact.errorRequired": "Please complete all required fields (name, email, and message).",
+        "contact.errorEmail": "Please enter a valid email address.",
+        "contact.whatsapp": "WhatsApp",
+        "contact.callNow": "Call now",
+        "contact.infoTitle": "Office and plant access",
+        "contact.addressLabel": "Address",
+        "contact.emailLabel": "Email",
+        "contact.phoneLabel": "Phone",
+        "contact.mapTitle": "Google Maps",
+        "location.title": "Our location",
+        "location.subtitle": "Visit our office or get directions.",
+        "location.addressLabel": "Address",
+        "location.addressLine1": SITE_CONFIG.companyNameEn,
+        "location.addressLine2": "Amman, Jordan",
+        "location.emailLabel": "Email",
+        "location.phoneLabel": "Phone",
+        "location.getDirections": "Get directions",
+        "footer.summary": "Since 1982 — Jordanian manufacturer of reinforced and non-reinforced concrete pipes, manholes, culverts, barriers, kerbstones, tiles, home connections, and precast infrastructure for ministry, Water Authority, municipal, and GAM programmes.",
+        "footer.quickLinks": "Explore",
+        "footer.productsTitle": "Products",
+        "footer.linkRcp": "Reinforced concrete pipes",
+        "footer.linkNrcp": "Non-reinforced pipes",
+        "footer.linkManhole": "Manholes",
+        "footer.linkCulvert": "Culverts",
+        "footer.linkBarrier": "Concrete barriers",
+        "footer.linkKerb": "Kerbstones",
+        "footer.linkTile": "Concrete tiles",
+        "footer.linkHomeconn": "Home connection units",
+        "footer.contact": "Contact",
+        "footer.follow": "Social",
+        "footer.socialFacebook": "Facebook",
+        "footer.socialLinkedin": "LinkedIn",
+        "footer.companyName": SITE_CONFIG.companyNameEn,
+        "footer.rights": "All rights reserved.",
+        "footer.legal": "Jordanian, British, and American standards orientation · Quality-controlled manufacturing · Tender-ready documentation",
+        "a11y.menu": "Open menu",
+        "a11y.closeDialog": "Close dialog",
+        "a11y.whatsappFloat": "WhatsApp",
+        "a11y.scrollTop": "Back to top",
+        "a11y.mapEmbed": "Office location map",
+        "aboutSummary.title": "About " + SITE_CONFIG.companyNameEn,
+        "aboutSummary.body": SITE_CONFIG.companyNameEn + " has manufactured concrete infrastructure since 1982, including reinforced and non-reinforced pipes, manholes, culverts, barriers, kerbstones, tiles, and home connection systems for Jordanian utilities and public works.",
+        "aboutSummary.bullet1": "Pipes, manholes, and culverts for drainage and utilities",
+        "aboutSummary.bullet2": "Barriers, kerbstones, and concrete tiles for roads and urban works",
+        "aboutSummary.bullet3": "Home connections and precast accessories for networked infrastructure",
+        "aboutSummary.link": "Learn our story",
+        "featured.title": "Featured products",
+        "featured.subtitle": "Core factory lines for national infrastructure programmes.",
+        "featured.viewAll": "View all products",
+        "featured.viewDetails": "View details"
+      },
+      ar: {
+        "nav.skip": "تخطي إلى المحتوى",
+        "nav.brand": SITE_CONFIG.companyNameAr,
+        "nav.home": "الرئيسية",
+        "nav.products": "المنتجات",
+        "nav.projects": "المشاريع",
+        "nav.certifications": "المواصفات والجودة",
+        "nav.why": "لماذا نحن",
+        "nav.about": "من نحن",
+        "nav.contact": "اتصل بنا",
+        "nav.location": "الموقع",
+        "nav.profile": "الملف التعريفي",
+        "nav.process": "الإنتاج",
+        "nav.technical": "بيانات فنية",
+        "nav.laboratory": "نتائج المختبر",
+        "profile.overline": "الملف التعريفي للشركة",
+        "profile.title": "شركة دلتا للأنابيب الإسمنتية",
+        "profile.subtitle": "مصنع أردني للأنابيب الخرسانية والبنية التحتية المسبقة الصب منذ 1982 — يخدم البرامج الحكومية والمرافق والبلديات والمقاولين الكبار.",
+        "profile.historyTitle": "تاريخ الشركة",
+        "profile.historyBody": "تأسست عام 1982، ونمت شركة دلتا للأنابيب الإسمنتية كمنتج متخصص للأنابيب الخرسانية المسلحة وغير المسلحة، والمناهل، والكولفرت، والحواجز، والبردورات، والبلاط الخرساني، وأنظمة وصل المنازل، وعناصر مسبقة داعمة للبنية التحتية الوطنية.",
+        "profile.expertiseTitle": "خبرة التصنيع",
+        "profile.expertiseBody": "يرتكز عملنا على عمليات مصنعية متكررة، وإشراف هندسي على خط الإنتاج، وأنظمة جودة تدعم وثائق المناقصات ومستندات تقديم الاستشاريين.",
+        "profile.capacityTitle": "قدرات المصنع والطاقة الإنتاجية",
+        "profile.capacityBody": "خطوط آلية وشبه آلية تدعم إنتاجاً عالياً للأنابيب والمسبق مع ساحات تخزين ومعدات رفع وتنسيق إرسال للتسليمات على مستوى البرامج. يُجدول الإنتاج وفق جداول الكميات ومراحل صاحب العمل.",
+        "profile.specializationTitle": "تخصص البنية التحتية",
+        "profile.specializationBody": "نورد شبكات أنابيب مدفونة، وهياكل وصول، وعناصر أمان طرقي، وأسطح صلبة حضرية للتصريف والصرف وممرات المرافق في أنحاء الأردن.",
+        "profile.supervisionTitle": "الإشراف الهندسي",
+        "profile.supervisionBody": "ينسق الفريق الفني تفاصيل التسليح، وتجهيز القوالب، وتجانس الخرسانة، وأنظمة المعالجة، ومعايير الإطلاق بما يتوافق مع مواصفات المشروع والمعايير المرجعية.",
+        "profile.qcTitle": "أنظمة مراقبة الجودة",
+        "profile.qcBody": "فحص المواد الواردة، والتحقق الأبعادي أثناء الإنتاج، وأخذ عينات المكعبات، وفحص المنتج النهائي — لتوفير تتبع مناسب لجهات القطاع العام والمرافق.",
+        "profile.standardsTitle": "معايير التصنيع",
+        "profile.standardsBody": "يُنسق الإنتاج مع المتطلبات الأردنية ومع المعايير البريطانية والأمريكية عند الإشارة إليها في عقود المشاريع.",
+        "profile.reputationTitle": "السمعة في السوق",
+        "profile.reputationBody": "تتموضع الشركة كمورّد صناعي قائم لبرامج الوزارات، وشبكات هيئة المياه، والسلطات البلدية، وأعمال أمانة عمان الكبرى، وحزم المقاولين للبنية التحتية.",
+        "profile.clientsTitle": "من نخدم",
+        "profile.c1": "الوزارات والجهات العامة",
+        "profile.c2": "هيئة المياه ومالكو الشبكات",
+        "profile.c3": "البلديات على مستوى المملكة",
+        "profile.c4": "أمانة عمان الكبرى",
+        "profile.c5": "المكاتب الاستشارية والهندسية",
+        "profile.c6": "مقاولو البنية التحتية وEPC",
+        "process.overline": "سير العمل الصناعي",
+        "process.title": "مراحل الإنتاج",
+        "process.subtitle": "مراحل مضبوطة من قبول المواد حتى الفحص المخبري والتخزين والتسليم — لإنتاج بنية تحتية وفق المواصفات.",
+        "lab.overline": "ضمان الجودة",
+        "lab.title": "نتائج الفحوصات المخبرية",
+        "lab.subtitle": "فحوص وثائقية وضمان جودة بما يتوافق مع الممارسة الأردنية وبروتوكولات الجمعية العلمية الملكية (RSS) عندما يتطلب المشروع تحققاً مستقلاً.",
+        "lab.rssBadge": "تنسيق RSS عند التحديد",
+        "lab.jordanBadge": "توجه المواصفات الأردنية",
+        "lab.qaBadge": "تصنيع بمراقبة جودة",
+        "lab.disclaimer": "تُصدر قيم الاختبار والشهادات حسب المشروع والدفعة. اطلب التقارير الرسمية لتقديم المناقصات.",
+        "lab.requestBtn": "طلب وثائق الفحص",
+        "lab.downloadHint": "تقارير PDF متاحة عند الطلب",
+        "tech.overline": "بيانات هندسية",
+        "tech.title": "المواصفات الفنية",
+        "tech.subtitle": "يُصنع حسب جداول الكميات ورسومات الاستشاري والمعايير المرجعية — أكّد الأقطار والفئات والدرجات مع فريقنا الفني.",
+        "tech.table1Title": "الأنابيب الخرسانية — نطاق نموذجي",
+        "tech.table2Title": "عناصر المسبق — نطاق نموذجي",
+        "tech.colParameter": "البند",
+        "tech.colRcp": "أنابيب مسلحة",
+        "tech.colNrcp": "أنابيب غير مسلحة",
+        "tech.colManhole": "مناهل",
+        "tech.colCulvert": "كولفرت",
+        "tech.colStandard": "معايير مرجعية",
+        "projects.clientsTitle": "العملاء والقطاعات",
+        "projects.clientsSubtitle": "علاقات توريد طويلة الأمد عبر البنية التحتية العامة والمرافق وبرامج المقاولين.",
+        "clients.ministry": "الوزارات",
+        "clients.water": "هيئة المياه",
+        "clients.municipal": "البلديات",
+        "clients.gam": "أمانة عمان",
+        "clients.contractors": "المقاولون",
+        "clients.consultants": "الاستشاريون",
+        "hero.kicker": "أنابيب خرسانية ومسبق للبنية التحتية منذ 1982",
+        "hero.bgAlt": "مصنع شركة دلتا للأنابيب الإسمنتية — إنتاج الأنابيب والمسبق الصناعي",
+        "hero.headline": "حلول رائدة للأنابيب الخرسانية والبنية التحتية منذ 1982",
+        "hero.subhead": SITE_CONFIG.companyNameAr,
+        "hero.lead": "أنابيب خرسانية مسلحة وغير مسلحة، مناهل، كولفرت، حواجز، بردورات، بلاط خرساني، أنظمة وصل منازل، ومنتجات بنية تحتية مسبقة الصب—مصنّعة لمرافق الأردن والبلديات والمقاولين الكبار.",
+        "hero.ctaProducts": "استعراض المنتجات",
+        "hero.ctaQuote": "طلب عرض سعر",
+        "hero.title": "مصمم ليدوم",
+        "hero.description": "أنابيب خرسانية ومناهل وحواجز وحلول مسبقة الصب عالية الجودة للبنية التحتية والمشاريع الإنشائية.",
+        "hero.ctaContact": "تواصل معنا",
+        "stats.sectionTitle": "محطات الشركة",
+        "stats.foundedValue": "1982",
+        "stats.foundedLabel": "سنة التأسيس",
+        "stats.experienceLabel": "سنوات الخبرة في التصنيع",
+        "stats.volumeHeadline": "الآلاف",
+        "stats.volumeLabel": "منتجات خرسانية مصنّعة على مدى عقود",
+        "stats.trustHeadline": "القطاع العام والمرافق",
+        "stats.trustLabel": "مورّد موثوق لمشاريع الوزارات وهيئة المياه والبلديات وأمانة عمان الكبرى",
+        "products.overline": "مجموعة منتجات المصنع",
+        "products.title": "أنابيب خرسانية ومسبق للبنية التحتية الوطنية",
+        "products.subtitle": "إنتاج بما يتوافق مع كتالوج الشركة: أنابيب مسلحة وغير مسلحة، مناهل، كولفرت، حواجز، بردورات، بلاط، وصلات منازل، ومسبق داعم—بهندسة للمواصفات والمعايير ولوجستيات الموقع.",
+        "products.modalKicker": "بيان المنتج",
+        "products.viewDetails": "عرض التفاصيل",
+        "products.specs": "المواصفات والتفاصيل",
+        "filter.all": "الكل",
+        "filter.rcp": "أنابيب مسلحة",
+        "filter.nrcp": "أنابيب غير مسلحة",
+        "filter.manhole": "مناهل",
+        "filter.culvert": "كولفرت",
+        "filter.barrier": "حواجز",
+        "filter.kerb": "بردورات",
+        "filter.tile": "بلاط خرساني",
+        "filter.homeconn": "وصلات منازل",
+        "projects.overline": "الأسواق التي نخدمها",
+        "projects.title": "برامج البنية التحتية",
+        "projects.subtitle": "تدعم منتجاتنا أعمال الوزارات وشبكات هيئة المياه والبلديات في أنحاء الأردن ومشاريع أمانة عمان الكبرى—حيث تهم الجودة الموثقة والجدول الزمني.",
+        "cert.overline": "المواصفات والجودة",
+        "cert.title": "المواصفات وضمان الجودة",
+        "cert.subtitle": "ينظم الإنتاج وفق المتطلبات الأردنية والمعايير البريطانية والأمريكية المرجعية، مع مراقبة جودة منهجية عبر خطوط التصنيع.",
+        "cert.card1Title": "المواصفات الأردنية",
+        "cert.card1Body": "إنتاج وتوثيق بما يتوافق مع الأكواد الأردنية ومتطلبات العطاءات للبنية التحتية والمرافق العامة.",
+        "cert.card2Title": "المعايير البريطانية (BS)",
+        "cert.card2Body": "عند الإشارة إلى مواصفات BS في المشاريع، تُطبّق ضوابط المواد والأبعاد وفق المعيار المذكور ومستندات التقديم للاستشاري.",
+        "cert.card3Title": "المعايير الأمريكية (ASTM / AASHTO)",
+        "cert.card3Body": "عندما يحدد صاحب العمل معايير أمريكية مرجعية، تُدمج المتطلبات المناسبة في فحوص الجودة ووثائق إطلاق المنتج.",
+        "cert.card4Title": "تصنيع بمراقبة جودة",
+        "cert.card4Body": "خلط ومعالجة وفحوص أبعاد وتتبع عبر خطوط إنتاج آلية وشبه آلية.",
+        "why.overline": "لماذا تتعامل معنا",
+        "why.title": "تصنيع بمستوى مقاولي الحكومة",
+        "why.f1Title": "منذ 1982 — خبرة قطاعية عميقة",
+        "why.f1Body": "إنتاج طويل الأمد للأنابيب والمناهل والكولفرت والحواجز والبردورات والبلاط وأنظمة وصل المنازل لقطاع البنية التحتية في الأردن.",
+        "why.f2Title": "جودة بقيادة هندسية",
+        "why.f2Body": "تنفيذ العمل وفق المتطلبات الأردنية والمعايير البريطانية والأمريكية المرجعية، مع دمج مراقبة الجودة في خطوط آلية وشبه آلية.",
+        "why.f3Title": "جاهزية للبرامج الكبرى",
+        "why.f3Body": "موقع توريد موثوق لمشاريع الوزارات وهيئة المياه والبلديات وأمانة عمان الكبرى.",
+        "why.f4Title": "لوجستيات منسقة",
+        "why.f4Body": "تخزين مؤقت وتسليم متوافق مع جداول المقاولين في الحزم العامة الكبيرة.",
+        "why.f5Title": "أنظمة إنتاج آلية",
+        "why.f5Body": "هندسة أبعاد وإنتاج ثابت عبر معدات حديثة لبنود البنية التحتية عالية الحجم.",
+        "why.f6Title": "تواصل شفاف",
+        "why.f6Body": "فرق تجارية وفنية تدعم جداول الكميات والرسومات ووثائق المناقصات مع تسليم واضح لفرق الموقع.",
+        "aboutPage.overline": "تصنيع منذ 1982",
+        "aboutPage.title": "عن شركة دلتا للأنابيب الإسمنتية",
+        "aboutPage.tagline": "تأسست عام 1982، وتتخصص شركة دلتا للأنابيب الإسمنتية في الأنابيب الخرسانية المسلحة وغير المسلحة، والمناهل، والكولفرت، والحواجز الخرسانية، والبردورات، والبلاط الخرساني، وأنظمة وصل المنازل، ومنتجات البنية التحتية الخرسانية المسبقة الصب في الأردن.",
+        "aboutPage.historyTitle": "الخبرة في البنية التحتية وقدرات المصنع",
+        "aboutPage.historyBody": "برنامج التصنيع لدينا مُهيأ للبنية التحتية الوطنية: إنتاج آلي وشبه آلي، وجودة بضبط هندسي، ولوجستيات تناسب بيئة مشاريع الوزارات وهيئة المياه والبلديات وأمانة عمان الكبرى.",
+        "aboutPage.li1": "خطوط أنابيب مسلحة وغير مسلحة بضبط للأبعاد والمواد",
+        "aboutPage.li2": "مناهل مسبقة الصب وكولفرت وحواجز وبردورات وبلاط ووحدات وصل منازل بعمليات مصنعية مضبوطة",
+        "aboutPage.li3": "التزام بالمواصفات الأردنية والمعايير البريطانية والأمريكية المرجعية كما يحددها صاحب العمل والاستشاري",
+        "aboutPage.imageCaption": "إنتاج صناعي: أنابيب ومناهل وحواجز ومسبق للبنية التحتية",
+        "aboutPage.missionTitle": "المهمة",
+        "aboutPage.missionBody": "تقديم منتجات أنابيب خرسانية ومسبق للبنية التحتية موثوقة تلبي المواصفات والجدول الزمني ومتطلبات السلامة—بدعم هندسي منضبط وتواصل شفاف.",
+        "aboutPage.visionTitle": "الرؤية",
+        "aboutPage.visionBody": "أن نبقى مصنعاً أردنياً موثوقاً لمرافق القطاع العام والبلديات والمقاولين والاستشاريين الذين يحتاجون بنية تحتية خرسانية بمراقبة جودة على المستوى الوطني.",
+        "contact.title": "الاتصال وعروض الأسعار",
+        "contact.subtitle": "تواصل مع فريقنا التجاري والفني لجداول الكميات، الرسومات، جداول التسليم، ودعم المناقصات.",
+        "contact.formTitle": "طلب معلومات",
+        "contact.formHint": "نرد عادة خلال يوم عمل واحد.",
+        "contact.name": "الاسم الكامل",
+        "contact.email": "البريد الإلكتروني للعمل",
+        "contact.subject": "الموضوع أو المشروع",
+        "contact.message": "الرسالة",
+        "contact.send": "إرسال الرسالة",
+        "contact.success": "شكراً لكم. سيتواصل فريقنا معكم قريباً.",
+        "contact.errorRequired": "يرجى تعبئة جميع الحقول المطلوبة (الاسم والبريد والرسالة).",
+        "contact.errorEmail": "يرجى إدخال بريد إلكتروني صالح.",
+        "contact.whatsapp": "واتساب",
+        "contact.callNow": "اتصل الآن",
+        "contact.infoTitle": "المكتب والمصنع",
+        "contact.addressLabel": "العنوان",
+        "contact.emailLabel": "البريد الإلكتروني",
+        "contact.phoneLabel": "الهاتف",
+        "contact.mapTitle": "خريطة جوجل",
+        "location.title": "موقعنا",
+        "location.subtitle": "زر مكتبنا أو احصل على الاتجاهات.",
+        "location.addressLabel": "العنوان",
+        "location.addressLine1": SITE_CONFIG.companyNameAr,
+        "location.addressLine2": "عمان، الأردن",
+        "location.emailLabel": "البريد الإلكتروني",
+        "location.phoneLabel": "الهاتف",
+        "location.getDirections": "الحصول على الاتجاهات",
+        "footer.summary": "منذ 1982 — مصنع أردني للأنابيب الخرسانية المسلحة وغير المسلحة، والمناهل، والكولفرت، والحواجز، والبردورات، والبلاط، ووصلات المنازل، والمسبق للبنية التحتية لمشاريع الوزارات وهيئة المياه والبلديات وأمانة عمان الكبرى.",
+        "footer.quickLinks": "استكشف",
+        "footer.productsTitle": "المنتجات",
+        "footer.linkRcp": "أنابيب خرسانية مسلحة",
+        "footer.linkNrcp": "أنابيب غير مسلحة",
+        "footer.linkManhole": "مناهل",
+        "footer.linkCulvert": "كولفرت",
+        "footer.linkBarrier": "حواجز خرسانية",
+        "footer.linkKerb": "بردورات",
+        "footer.linkTile": "بلاط خرساني",
+        "footer.linkHomeconn": "وحدات وصل المنازل",
+        "footer.contact": "اتصل",
+        "footer.follow": "وسائل التواصل",
+        "footer.socialFacebook": "فيسبوك",
+        "footer.socialLinkedin": "لينكد إن",
+        "footer.companyName": SITE_CONFIG.companyNameAr,
+        "footer.rights": "جميع الحقوق محفوظة.",
+        "footer.legal": "توجه نحو المواصفات الأردنية والبريطانية والأمريكية · تصنيع بمراقبة جودة · وثائق جاهزة للمناقصات",
+        "a11y.menu": "فتح القائمة",
+        "a11y.closeDialog": "إغلاق النافذة",
+        "a11y.whatsappFloat": "واتساب",
+        "a11y.scrollTop": "العودة للأعلى",
+        "a11y.mapEmbed": "خريطة موقع المكتب",
+        "aboutSummary.title": "عن " + SITE_CONFIG.companyNameAr,
+        "aboutSummary.body": "تصنع " + SITE_CONFIG.companyNameAr + " بنية تحتية خرسانية منذ 1982، بما في ذلك أنابيب مسلحة وغير مسلحة، ومناهل، وكولفرت، وحواجز، وبردورات، وبلاطاً، وأنظمة وصل منازل، لمرافق الأردن والأعمال العامة.",
+        "aboutSummary.bullet1": "أنابيب ومناهل وكولفرت للتصريف والمرافق",
+        "aboutSummary.bullet2": "حواجز وبردورات وبلاط خرساني للطرق والأعمال الحضرية",
+        "aboutSummary.bullet3": "وصلات منازل وملحقات مسبقة للشبكات",
+        "aboutSummary.link": "تعرّف على قصتنا",
+        "featured.title": "منتجات مميزة",
+        "featured.subtitle": "خطوط المصنع الأساسية للبرامج الوطنية للبنية التحتية.",
+        "featured.viewAll": "عرض كل المنتجات",
+        "featured.viewDetails": "عرض التفاصيل"
+      }
+    };
+    let currentLang = localStorage.getItem("delta-lang") || "en";
+
+    function setMobileMenuOpen(open) {
+      var menu = document.getElementById("mobile-menu");
+      var btn = document.getElementById("mobile-menu-btn");
+      var overlay = document.getElementById("menu-overlay");
+      if (!menu) return;
+      menu.classList.toggle("hidden", !open);
+      if (btn) btn.setAttribute("aria-expanded", open ? "true" : "false");
+      if (overlay) {
+        overlay.classList.toggle("hidden", !open);
+        overlay.setAttribute("aria-hidden", open ? "false" : "true");
+      }
+      document.body.classList.toggle("overflow-hidden", open);
+    }
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      localStorage.setItem("delta-lang", lang);
+      var bundle = (TRANSLATIONS[lang] && TRANSLATIONS[lang]) || TRANSLATIONS.en;
+      document.querySelectorAll("[data-i18n]").forEach(function (el) {
+        var key = el.getAttribute("data-i18n");
+        var text = bundle[key];
+        if (text !== undefined && text !== null) el.textContent = text;
+      });
+      document.querySelectorAll("[data-i18n-attr]").forEach(function (el) {
+        var attr = el.getAttribute("data-i18n-attr");
+        var key = el.getAttribute("data-i18n-attr-key");
+        if (!attr || !key) return;
+        var val = bundle[key];
+        if (val !== undefined && val !== null) el.setAttribute(attr, String(val));
+      });
+      document.documentElement.lang = lang === "ar" ? "ar" : "en";
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      document.title = lang === "ar" ? SITE_CONFIG.titleSuffixAr : SITE_CONFIG.titleSuffixEn;
+      var metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute("content", lang === "ar" ? SITE_CONFIG.metaDescAr : SITE_CONFIG.metaDescEn);
+      var ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc) ogDesc.setAttribute("content", lang === "ar" ? SITE_CONFIG.metaDescAr : SITE_CONFIG.metaDescEn);
+      var modalPanel = document.getElementById("product-modal-panel");
+      var modalContent = document.getElementById("modal-content");
+      var dirVal = lang === "ar" ? "rtl" : "ltr";
+      if (modalPanel) modalPanel.setAttribute("dir", dirVal);
+      if (modalContent) modalContent.setAttribute("dir", dirVal);
+      document.querySelectorAll(".lang-btn").forEach(function (btn) {
+        var isActive = btn.getAttribute("data-lang") === lang;
+        btn.setAttribute("aria-pressed", isActive);
+        btn.classList.toggle("border-white/50", isActive);
+        btn.classList.toggle("bg-white/20", isActive);
+        btn.classList.toggle("text-white", isActive);
+        btn.classList.toggle("border-white/25", !isActive);
+        btn.classList.toggle("bg-white/10", !isActive);
+        btn.classList.toggle("text-slate-300", !isActive);
+      });
+      if (typeof renderProductSections === "function") renderProductSections();
+      if (typeof renderProcessTimeline === "function") renderProcessTimeline();
+      if (typeof renderTechnicalTables === "function") renderTechnicalTables();
+      if (typeof renderLabResults === "function") renderLabResults();
+      if (typeof renderClientsGrid === "function") renderClientsGrid();
+      if (typeof renderProjects === "function") renderProjects();
+      if (typeof bindRevealAnimations === "function") bindRevealAnimations();
+    }
+
+    document.querySelectorAll(".lang-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        applyLanguage(btn.getAttribute("data-lang"));
+      });
+    });
+
+    function productLocaleContent(p) {
+      if (p && p.en && p.ar) return currentLang === "ar" ? p.ar : p.en;
+      return null;
+    }
+    function productTitle(p) {
+      var loc = productLocaleContent(p);
+      if (loc && loc.title) return loc.title;
+      return (p && p.title) || "";
+    }
+    function productDescription(p) {
+      var loc = productLocaleContent(p);
+      if (loc && loc.description) return loc.description;
+      return (p && p.description) || "";
+    }
+    function productSpecs(p) {
+      var loc = productLocaleContent(p);
+      if (loc && Array.isArray(loc.specifications)) return loc.specifications;
+      if (p && Array.isArray(p.specifications)) return p.specifications;
+      return [];
+    }
+    function productCurrencyLabel(p) {
+      var loc = productLocaleContent(p);
+      if (loc && loc.currencyLabel) return loc.currencyLabel;
+      return (p && p.currency) || "Quote";
+    }
+    function escapeHtml(str) {
+      if (str == null) return "";
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderProductCard(p, viewDetailsText) {
+      var t = productTitle(p);
+      var d = productDescription(p);
+      var cur = productCurrencyLabel(p);
+      return (
+        '<article class="card-3d group flex min-h-0 flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white/95 shadow-sm ring-1 ring-slate-900/[0.04] backdrop-blur-sm">' +
+        '<div class="aspect-[4/3] shrink-0 overflow-hidden bg-slate-100">' +
+        '<img src="./p1.png" alt="' + escapeHtml(t) + '" class="h-full w-full object-cover transition duration-500 ease-out group-hover:scale-[1.03]" loading="lazy" decoding="async" />' +
+        "</div>" +
+        '<div class="flex min-h-[12rem] flex-1 flex-col p-6">' +
+        '<h3 class="text-lg font-semibold leading-snug text-slate-900">' +
+        escapeHtml(t) +
+        "</h3>" +
+        '<p class="mt-1 flex-1 text-sm leading-relaxed text-slate-600 line-clamp-3">' +
+        escapeHtml(d) +
+        "</p>" +
+        '<p class="mt-3 text-xl font-bold text-primary-royal">' +
+        escapeHtml(p.price) +
+        ' <span class="text-sm font-normal text-slate-500">' +
+        escapeHtml(cur) +
+        "</span></p>" +
+        '<button type="button" class="product-detail-btn mt-4 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-primary-royal px-4 py-2.5 text-sm font-semibold text-white shadow-md shadow-primary-900/15 transition hover:bg-primary-800 sm:w-auto" data-product-id="' +
+        escapeHtml(p.id) +
+        '">' +
+        escapeHtml(viewDetailsText) +
+        "</button>" +
+        "</div></article>"
+      );
+    }
+
+    var gridEl = document.getElementById("products-grid");
+    var currentProductFilter = "all";
+
+    function setProductFilterButtonsActive(filter) {
+      document.querySelectorAll(".product-filter").forEach(function (btn) {
+        var isActive = btn.getAttribute("data-filter") === filter;
+        btn.setAttribute("aria-pressed", isActive ? "true" : "false");
+        btn.classList.toggle("border-primary-royal", isActive);
+        btn.classList.toggle("bg-primary-royal", isActive);
+        btn.classList.toggle("text-white", isActive);
+        btn.classList.toggle("border-slate-200", !isActive);
+        btn.classList.toggle("bg-slate-50", !isActive);
+        btn.classList.toggle("text-slate-700", !isActive);
+      });
+    }
+
+    function productsForCurrentFilter() {
+      if (currentProductFilter === "all") return PRODUCTS;
+      return PRODUCTS.filter(function (p) { return p.category === currentProductFilter; });
+    }
+
+    function renderProductSections() {
+      var viewDetailsProducts = (TRANSLATIONS[currentLang] && TRANSLATIONS[currentLang]["products.viewDetails"]) || "View Details";
+      if (gridEl) {
+        gridEl.innerHTML = productsForCurrentFilter().map(function (p) { return renderProductCard(p, viewDetailsProducts); }).join("");
+      }
+      setProductFilterButtonsActive(currentProductFilter);
+    }
+
+    function projectLocalized(proj, key) {
+      var arKey = key + "Ar";
+      return currentLang === "ar" && proj[arKey] ? proj[arKey] : proj[key];
+    }
+
+    function renderProjects() {
+      var el = document.getElementById("projects-grid");
+      if (!el) return;
+      el.innerHTML = PROJECTS.map(function (proj, i) {
+        var title = projectLocalized(proj, "title");
+        var loc = projectLocalized(proj, "loc");
+        var desc = projectLocalized(proj, "desc");
+        var delay = (i % 4) * 70;
+        return (
+          '<article class="reveal card-3d group overflow-hidden rounded-2xl border border-slate-200/90 bg-white/95 shadow-sm ring-1 ring-slate-900/[0.04] backdrop-blur-sm" style="transition-delay:' + delay + 'ms">' +
+          '<div class="aspect-[16/10] overflow-hidden bg-slate-100">' +
+          '<img src="' + proj.image + '" alt="" class="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-[1.03]" loading="lazy" decoding="async" />' +
+          "</div>" +
+          '<div class="p-6">' +
+          '<p class="text-xs font-bold uppercase tracking-wider text-primary-600">' + loc.replace(/</g, "&lt;") + "</p>" +
+          '<h3 class="mt-2 text-xl font-bold text-slate-900">' + title.replace(/</g, "&lt;") + "</h3>" +
+          '<p class="mt-2 text-sm leading-relaxed text-slate-600">' + desc.replace(/</g, "&lt;") + "</p>" +
+          "</div></article>"
+        );
+      }).join("");
+    }
+
+    function stepLocale(step) {
+      return currentLang === "ar" && step.ar ? step.ar : step.en;
+    }
+
+    function renderProcessTimeline() {
+      var el = document.getElementById("process-timeline");
+      if (!el) return;
+      el.innerHTML = MANUFACTURING_STEPS.map(function (step, i) {
+        var loc = stepLocale(step);
+        return (
+          '<div class="process-step reveal" style="transition-delay:' + (i * 50) + 'ms">' +
+          '<div class="process-step-num" aria-hidden="true">' + escapeHtml(step.icon) + "</div>" +
+          '<div class="process-step-card">' +
+          '<p class="text-xs font-bold uppercase tracking-wider text-sky-400">' + String(i + 1).padStart(2, "0") + "</p>" +
+          '<h3 class="mt-2 text-lg font-bold text-white">' + escapeHtml(loc.title) + "</h3>" +
+          '<p class="mt-2 text-sm leading-relaxed text-slate-400">' + escapeHtml(loc.body) + "</p>" +
+          "</div></div>"
+        );
+      }).join("");
+    }
+
+    function renderLabResults() {
+      var el = document.getElementById("lab-results-grid");
+      if (!el) return;
+      var hint = (TRANSLATIONS[currentLang] && TRANSLATIONS[currentLang]["lab.downloadHint"]) || "PDF on request";
+      el.innerHTML = LAB_TESTS.map(function (test, i) {
+        var loc = currentLang === "ar" && test.ar ? test.ar : test.en;
+        return (
+          '<article class="lab-card reveal card-3d flex flex-col rounded-2xl border border-slate-200 bg-gradient-to-br from-white to-slate-50 p-6 shadow-sm" style="transition-delay:' + (i * 60) + 'ms">' +
+          '<div class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-100 text-2xl" aria-hidden="true">' + escapeHtml(test.icon) + "</div>" +
+          '<h3 class="mt-4 text-lg font-bold text-slate-900">' + escapeHtml(loc.title) + "</h3>" +
+          '<p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">' + escapeHtml(loc.body) + "</p>" +
+          '<a href="#contact" class="mt-5 inline-flex items-center gap-2 rounded-lg border border-primary-200 bg-primary-50 px-3 py-2 text-xs font-bold text-primary-royal transition hover:bg-primary-100">' +
+          '<span>' + escapeHtml(hint) + "</span></a></article>"
+        );
+      }).join("");
+    }
+
+    function renderTechnicalTables() {
+      var pipesEl = document.getElementById("tech-table-pipes");
+      var precastEl = document.getElementById("tech-table-precast");
+      var b = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+      var colParam = b["tech.colParameter"] || "Parameter";
+      var colRcp = b["tech.colRcp"] || "Reinforced";
+      var colNrcp = b["tech.colNrcp"] || "Non-reinforced";
+      var colManhole = b["tech.colManhole"] || "Manholes";
+      var colCulvert = b["tech.colCulvert"] || "Culverts";
+      var colStd = b["tech.colStandard"] || "Standards";
+      if (pipesEl) {
+        var head =
+          "<table class=\"tech-table\"><thead><tr><th>" + escapeHtml(colParam) + "</th><th>" + escapeHtml(colRcp) + "</th><th>" + escapeHtml(colNrcp) + "</th><th>" + escapeHtml(colStd) + "</th></tr></thead><tbody>";
+        var body = TECH_PIPE_ROWS.map(function (row) {
+          var param = currentLang === "ar" ? row.paramAr : row.paramEn;
+          return "<tr><td class=\"font-semibold text-slate-800\">" + escapeHtml(param) + "</td><td>" + escapeHtml(row.rcp) + "</td><td>" + escapeHtml(row.nrcp) + "</td><td>" + escapeHtml(row.std) + "</td></tr>";
+        }).join("");
+        pipesEl.innerHTML = head + body + "</tbody></table>";
+      }
+      if (precastEl) {
+        var head2 =
+          "<table class=\"tech-table\"><thead><tr><th>" + escapeHtml(colParam) + "</th><th>" + escapeHtml(colManhole) + "</th><th>" + escapeHtml(colCulvert) + "</th><th>" + escapeHtml(colStd) + "</th></tr></thead><tbody>";
+        var body2 = TECH_PRECAST_ROWS.map(function (row) {
+          var param = currentLang === "ar" ? row.paramAr : row.paramEn;
+          return "<tr><td class=\"font-semibold text-slate-800\">" + escapeHtml(param) + "</td><td>" + escapeHtml(row.manhole) + "</td><td>" + escapeHtml(row.culvert) + "</td><td>" + escapeHtml(row.std) + "</td></tr>";
+        }).join("");
+        precastEl.innerHTML = head2 + body2 + "</tbody></table>";
+      }
+    }
+
+    function renderClientsGrid() {
+      var el = document.getElementById("clients-grid");
+      if (!el) return;
+      var b = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+      el.innerHTML = CLIENT_SECTORS.map(function (c) {
+        var label = b[c.key] || c.key;
+        return '<div class="client-logo-slot reveal">' + escapeHtml(label) + "</div>";
+      }).join("");
+    }
+
+    function openProductModal(productId) {
+      setMobileMenuOpen(false);
+      var product = PRODUCTS.find(function (p) {
+        return String(p.id) === String(productId);
+      });
+      if (!product) return;
+      var specs = productSpecs(product);
+      var specsHtml = specs
+        .map(function (s) {
+          return (
+            '<li class="flex items-start gap-2 text-slate-700 rtl:flex-row-reverse">' +
+            '<span class="shrink-0 text-primary-600" aria-hidden="true">✓</span>' +
+            '<span class="min-w-0 leading-relaxed">' +
+            escapeHtml(s) +
+            "</span></li>"
+          );
+        })
+        .join("");
+      var specsLabel = (TRANSLATIONS[currentLang] && TRANSLATIONS[currentLang]["products.specs"]) || "Specifications / Details";
+      var t = productTitle(product);
+      var d = productDescription(product);
+      var cur = productCurrencyLabel(product);
+      var mc = document.getElementById("modal-content");
+      if (!mc) return;
+      mc.innerHTML =
+        '<div class="aspect-video max-h-[52vh] overflow-hidden rounded-xl bg-slate-100 sm:max-h-none">' +
+        '<img src="' +
+        escapeHtml(product.image) +
+        '" alt="' +
+        escapeHtml(t) +
+        '" class="h-full w-full object-cover" /></div>' +
+        '<h2 id="modal-title" class="mt-4 text-2xl font-bold leading-tight text-slate-900">' +
+        escapeHtml(t) +
+        "</h2>" +
+        '<p class="mt-2 leading-relaxed text-slate-600">' +
+        escapeHtml(d) +
+        "</p>" +
+        '<p class="mt-4 text-2xl font-bold text-primary-royal">' +
+        escapeHtml(product.price) +
+        ' <span class="text-base font-normal text-slate-500">' +
+        escapeHtml(cur) +
+        "</span></p>" +
+        '<h3 class="mt-6 text-sm font-semibold uppercase tracking-wider text-slate-500">' +
+        escapeHtml(specsLabel) +
+        "</h3>" +
+        '<ul class="mt-3 list-none space-y-2 ps-0">' +
+        specsHtml +
+        "</ul>";
+      var modal = document.getElementById("product-modal");
+      if (!modal) return;
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeModal() {
+      var modal = document.getElementById("product-modal");
+      if (!modal) return;
+      if (!modal.classList.contains("flex")) return;
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.style.overflow = "";
+    }
+
+    document.body.addEventListener("click", function (e) {
+      var btn = e.target.closest(".product-detail-btn");
+      if (btn) {
+        e.preventDefault();
+        openProductModal(btn.getAttribute("data-product-id"));
+      }
+    });
+
+    var modalCloseBtn = document.getElementById("modal-close");
+    if (modalCloseBtn) modalCloseBtn.addEventListener("click", closeModal);
+    var modalBackdrop = document.getElementById("modal-backdrop");
+    if (modalBackdrop) modalBackdrop.addEventListener("click", closeModal);
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape") return;
+      var modal = document.getElementById("product-modal");
+      if (modal && modal.classList.contains("flex")) closeModal();
+    });
+
+    function wireContactLinks() {
+      var mail = "mailto:" + SITE_CONFIG.email;
+      ["contact-email-link", "location-email-link", "footer-email-link"].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) {
+          el.href = mail;
+          el.textContent = SITE_CONFIG.email;
+        }
+      });
+      var tel = "tel:" + SITE_CONFIG.phoneTel;
+      ["contact-phone-link", "location-phone-link", "footer-phone-link"].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.href = tel;
+      });
+      var phoneDisplay = document.getElementById("contact-phone-display");
+      if (phoneDisplay) {
+        phoneDisplay.href = tel;
+        phoneDisplay.textContent = SITE_CONFIG.phoneDisplay;
+      }
+      var footerPhone = document.getElementById("footer-phone-link");
+      if (footerPhone) footerPhone.textContent = SITE_CONFIG.phoneDisplay;
+      var waFloat = document.getElementById("whatsapp-float");
+      var waCta = document.getElementById("whatsapp-cta");
+      if (waFloat) waFloat.href = SITE_CONFIG.whatsappUrl;
+      if (waCta) waCta.href = SITE_CONFIG.whatsappUrl;
+      var dir = document.getElementById("location-directions-link");
+      if (dir) dir.href = SITE_CONFIG.mapsDirectionsUrl;
+    }
+
+    function i18nText(key) {
+      var b = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+      var t = b && b[key];
+      if (t !== undefined && t !== null && String(t).length) return String(t);
+      var fb = TRANSLATIONS.en;
+      return (fb && fb[key]) || "";
+    }
+
+    var contactForm = document.getElementById("contact-form");
+    if (contactForm) {
+      function hideFormError() {
+        var errEl = document.getElementById("form-error");
+        if (errEl) {
+          errEl.textContent = "";
+          errEl.classList.add("hidden");
+        }
+      }
+      contactForm.querySelectorAll("input, textarea").forEach(function (field) {
+        field.addEventListener("input", hideFormError);
+        field.addEventListener("change", hideFormError);
+      });
+      contactForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var success = document.getElementById("form-success");
+        var name = document.getElementById("contact-name");
+        var email = document.getElementById("contact-email-input");
+        var message = document.getElementById("contact-message");
+        var errEl = document.getElementById("form-error");
+        hideFormError();
+        if (success) success.classList.add("hidden");
+        if (!name || !email || !message) return;
+        if (!name.value.trim() || !email.value.trim() || !message.value.trim()) {
+          if (errEl) {
+            errEl.textContent = i18nText("contact.errorRequired");
+            errEl.classList.remove("hidden");
+          }
+          return;
+        }
+        var em = email.value.trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) {
+          if (errEl) {
+            errEl.textContent = i18nText("contact.errorEmail");
+            errEl.classList.remove("hidden");
+          }
+          return;
+        }
+        contactForm.reset();
+        if (success) {
+          success.classList.remove("hidden");
+          success.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      });
+    }
+
+    var mobileMenuBtn = document.getElementById("mobile-menu-btn");
+    var mobileMenuEl = document.getElementById("mobile-menu");
+    if (mobileMenuBtn && mobileMenuEl) {
+      mobileMenuBtn.addEventListener("click", function () {
+        setMobileMenuOpen(mobileMenuEl.classList.contains("hidden"));
+      });
+    }
+    var menuOverlay = document.getElementById("menu-overlay");
+    if (menuOverlay) {
+      menuOverlay.addEventListener("click", function () {
+        setMobileMenuOpen(false);
+      });
+    }
+    document.querySelectorAll(".nav-mobile-link").forEach(function (link) {
+      link.addEventListener("click", function () {
+        setMobileMenuOpen(false);
+      });
+    });
+
+    var revealObserver = null;
+    function bindRevealAnimations() {
+      if (revealObserver) {
+        revealObserver.disconnect();
+        revealObserver = null;
+      }
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.querySelectorAll(".reveal").forEach(function (el) {
+          el.classList.add("reveal-visible");
+        });
+        return;
+      }
+      if (!("IntersectionObserver" in window)) {
+        document.querySelectorAll(".reveal").forEach(function (el) {
+          el.classList.add("reveal-visible");
+        });
+        return;
+      }
+      revealObserver = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("reveal-visible");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { root: null, rootMargin: "0px 0px 48px 0px", threshold: 0 }
+      );
+      document.querySelectorAll(".reveal").forEach(function (el) {
+        if (!el.classList.contains("reveal-visible")) revealObserver.observe(el);
+      });
+    }
+
+    function bindStatsCounters() {
+      var statsEl = document.getElementById("stats");
+      if (!statsEl) return;
+      var ran = false;
+      var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      function animateCounters() {
+        if (ran) return;
+        ran = true;
+        document.querySelectorAll(".counter").forEach(function (el) {
+          var target = parseInt(el.getAttribute("data-target"), 10);
+          var suffix = el.getAttribute("data-suffix") || "";
+          if (isNaN(target)) return;
+          if (reduced) {
+            el.textContent = String(target) + suffix;
+            return;
+          }
+          var duration = 1000;
+          var t0 = performance.now();
+          function frame(now) {
+            var p = Math.min(1, (now - t0) / duration);
+            var eased = 1 - Math.pow(1 - p, 3);
+            el.textContent = String(Math.floor(target * eased)) + suffix;
+            if (p < 1) requestAnimationFrame(frame);
+            else el.textContent = String(target) + suffix;
+          }
+          requestAnimationFrame(frame);
+        });
+      }
+      if (reduced) {
+        animateCounters();
+        return;
+      }
+      if (!("IntersectionObserver" in window)) {
+        animateCounters();
+        return;
+      }
+      var obs = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              animateCounters();
+              obs.disconnect();
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+      obs.observe(statsEl);
+    }
+
+    function initHeroParallax() {
+      var wrap = document.getElementById("hero-parallax-wrap");
+      var hero = document.getElementById("home");
+      if (!wrap || !hero) return;
+      var reduceMq = window.matchMedia("(prefers-reduced-motion: reduce)");
+      var narrowMq = window.matchMedia("(max-width: 767px)");
+      function enabled() {
+        return !reduceMq.matches && !narrowMq.matches;
+      }
+      var ticking = false;
+      function applyParallax() {
+        ticking = false;
+        if (!enabled()) {
+          wrap.style.removeProperty("transform");
+          return;
+        }
+        var rect = hero.getBoundingClientRect();
+        var vh = window.innerHeight || 1;
+        var span = rect.height + vh;
+        var progress = span > 0 ? 1 - Math.max(0, Math.min(1, rect.bottom / span)) : 0;
+        var y = (progress - 0.45) * 32;
+        var x = (progress - 0.5) * 12;
+        wrap.style.transform =
+          "translate3d(calc(-50% + " + x.toFixed(1) + "px), calc(-50% + " + y.toFixed(1) + "px), 0)";
+      }
+      function onScroll() {
+        if (!enabled()) return;
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(applyParallax);
+        }
+      }
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window.addEventListener("resize", onScroll, { passive: true });
+      reduceMq.addEventListener("change", applyParallax);
+      narrowMq.addEventListener("change", applyParallax);
+      applyParallax();
+    }
+
+    var scrollTopBtn = document.getElementById("scroll-top-btn");
+    if (scrollTopBtn) {
+      window.addEventListener(
+        "scroll",
+        function () {
+          scrollTopBtn.classList.toggle("hidden", window.scrollY < 420);
+        },
+        { passive: true }
+      );
+      scrollTopBtn.addEventListener("click", function () {
+        var instant = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        window.scrollTo({ top: 0, behavior: instant ? "auto" : "smooth" });
+      });
+    }
+
+    var productFiltersEl = document.getElementById("product-filters");
+    if (productFiltersEl) {
+      productFiltersEl.addEventListener("click", function (e) {
+        var btn = e.target.closest(".product-filter");
+        if (!btn) return;
+        currentProductFilter = btn.getAttribute("data-filter") || "all";
+        renderProductSections();
+        bindRevealAnimations();
+      });
+    }
+
+    var footerYear = document.getElementById("footer-year");
+    if (footerYear) footerYear.textContent = String(new Date().getFullYear());
+    wireContactLinks();
+    initHeroParallax();
+    bindStatsCounters();
+    renderProcessTimeline();
+    renderTechnicalTables();
+    renderLabResults();
+    renderClientsGrid();
+    applyLanguage(currentLang);
+  </script>
+</body>
+</html>
