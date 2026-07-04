@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "title": "Portland Cement Type I",
+    "description": "General-purpose cement for construction, foundations, and structural concrete.",
+    "price": "24.99",
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&h=400&fit=crop",
+    "specifications": [
+      "Strength: 42.5 MPa at 28 days",
+      "Setting time: Initial 45 min, Final 10 hrs",
+      "Fineness: 300 m²/kg min",
+      "Sulfate resistance: Standard",
+      "Packaging: 50 kg bags"
+    ],
+    "featured": true
+  },
+  {
+    "id": "2",
+    "title": "Portland Cement Type II",
+    "description": "Moderate sulfate-resistant cement for structures exposed to soil or groundwater.",
+    "price": "27.50",
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1504309092620-4d0ec726efa4?w=600&h=400&fit=crop",
+    "specifications": [
+      "Strength: 42.5 MPa at 28 days",
+      "Moderate heat of hydration",
+      "Sulfate resistance: Moderate",
+      "Low alkali content",
+      "Packaging: 50 kg bags"
+    ],
+    "featured": true
+  },
+  {
+    "id": "3",
+    "title": "White Portland Cement",
+    "description": "Decorative and architectural concrete, terrazzo, and precast applications.",
+    "price": "45.00",
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600&h=400&fit=crop",
+    "specifications": [
+      "Whiteness: 85% min reflectance",
+      "Strength: 42.5 MPa at 28 days",
+      "Color consistency guaranteed",
+      "Ideal for architectural finishes",
+      "Packaging: 25 kg & 50 kg bags"
+    ],
+    "featured": true
+  },
+  {
+    "id": "4",
+    "title": "Rapid Hardening Cement",
+    "description": "Fast-setting cement for repairs, cold weather concreting, and quick turnaround projects.",
+    "price": "32.00",
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&h=400&fit=crop",
+    "specifications": [
+      "Early strength: 20 MPa at 24 hours",
+      "Final set: 4–6 hours",
+      "Ideal for repairs and precast",
+      "Cold-weather compatible",
+      "Packaging: 50 kg bags"
+    ],
+    "featured": false
+  },
+  {
+    "id": "5",
+    "title": "Masonry Cement",
+    "description": "Pre-blended mortar cement for brick, block, and stone masonry.",
+    "price": "18.75",
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&h=400&fit=crop",
+    "specifications": [
+      "Workability: High",
+      "Water retention: Excellent",
+      "Bond strength: Type S equivalent",
+      "Color: Gray or White",
+      "Packaging: 40 lb bags"
+    ],
+    "featured": false
+  },
+  {
+    "id": "6",
+    "title": "Concrete Mix 40 MPa",
+    "description": "High-strength ready-mix equivalent for heavy-duty floors and structural elements.",
+    "price": "89.00",
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&h=400&fit=crop",
+    "specifications": [
+      "Compressive strength: 40 MPa",
+      "Aggregate size: 20 mm max",
+      "Slump: 75–100 mm",
+      "Suitable for industrial floors",
+      "Order by cubic meter"
+    ],
+    "featured": false
+  }
+]
