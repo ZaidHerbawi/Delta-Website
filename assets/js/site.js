@@ -2,18 +2,18 @@
      * Site configuration — single source for legal name & contact (used with translations).
      */
     const SITE_CONFIG = {
-      companyNameEn: "Delta Cement Pipes Company",
-      companyNameAr: "شركة دلتا للمنتجات الاسمنتية م.م",
-      titleSuffixEn: "Delta Cement Pipes Company | Infrastructure & Precast",
-      titleSuffixAr: "شركة دلتا للمنتجات الاسمنتية م.م | البنية التحتية",
+      companyNameEn: "Delta Cement Products",
+      companyNameAr: "شركة دلتا للمنتجات الاسمنتية",
+      titleSuffixEn: "Delta Cement Products | Infrastructure & Precast",
+      titleSuffixAr: "شركة دلتا للمنتجات الاسمنتية | البنية التحتية",
       email: "deltacementproducts@gmail.com",
       phoneTel: "+962795563364",
       phoneDisplay: "+962 795 563 364",
       whatsappUrl: "https://wa.me/962795563364",
       facebookUrl: "https://www.facebook.com/Delta.Cement.Pipes/",
       mapsDirectionsUrl: "https://www.google.com/maps/dir//31.9317072,35.9941256",
-      metaDescEn: "Since 1982 — Delta Cement Pipes Company: reinforced and non-reinforced concrete pipes, manholes, barriers, and precast infrastructure for Jordan.",
-      metaDescAr: "منذ 1982 — شركة دلتا للمنتجات الاسمنتية م.م: أنابيب خرسانية مسلحة وغير مسلحة، مناهل، حواجز، ومسبق للبنية التحتية في الأردن."
+      metaDescEn: "Since 1982 — Delta Cement Products: reinforced and non-reinforced concrete pipes, manholes, barriers, and precast infrastructure for Jordan.",
+      metaDescAr: "منذ 1982 — شركة دلتا للمنتجات الاسمنتية: أنابيب خرسانية مسلحة وغير مسلحة، مناهل، حواجز، ومسبق للبنية التحتية في الأردن."
     };
 
     
@@ -120,10 +120,10 @@
         "nav.process": "Manufacturing Process",
         "nav.laboratory": "Laboratory Tests",
         "profile.overline": "Corporate profile",
-        "profile.title": "Delta Cement Pipes Company",
+        "profile.title": SITE_CONFIG.companyNameEn,
         "profile.subtitle": "Jordanian manufacturer of concrete pipes and precast infrastructure since 1982 — serving government programmes, utilities, municipalities, and major contractors.",
         "profile.historyTitle": "Company history",
-        "profile.historyBody": "Established in 1982, Delta Cement Pipes Company has grown as a dedicated producer of reinforced and non-reinforced concrete pipes, manholes, barriers, and supporting precast elements for national infrastructure.",
+        "profile.historyBody": "Established in 1982, " + SITE_CONFIG.companyNameEn + " has grown as a dedicated producer of reinforced and non-reinforced concrete pipes, manholes, barriers, and supporting precast elements for national infrastructure.",
         "profile.expertiseTitle": "Manufacturing expertise",
         "profile.expertiseBody": "Our work is centred on repeatable factory processes, engineering supervision on the production floor, and quality systems that support tender documentation and consultant submittals.",
         "profile.capacityTitle": "Factory capabilities & capacity",
@@ -173,7 +173,7 @@
         "clients.contractors": "Contractors",
         "clients.consultants": "Consultants",
         "hero.kicker": "Concrete pipes & precast infrastructure since 1982",
-        "hero.bgAlt": "Delta Cement Pipes factory — industrial precast and pipe production",
+        "hero.bgAlt": "Delta Cement Products factory — industrial precast and pipe production",
         "hero.headline": "Leading concrete pipe & infrastructure solutions since 1982",
         "hero.subhead": SITE_CONFIG.companyNameEn,
         "hero.slogan": "Delta… quality projects are built on.",
@@ -230,8 +230,8 @@
         "why.f6Title": "Transparent communication",
         "why.f6Body": "Commercial and technical teams support BOQs, drawings, and tender documentation with clear handover to site teams.",
         "aboutPage.overline": "Manufacturing since 1982",
-        "aboutPage.title": "About Delta Cement Pipes Company",
-        "aboutPage.tagline": "Founded in 1982, Delta Cement Pipes Company specialises in reinforced and non-reinforced concrete pipes, manholes, concrete barriers, and precast concrete infrastructure products for Jordan.",
+        "aboutPage.title": "About " + SITE_CONFIG.companyNameEn,
+        "aboutPage.tagline": "Founded in 1982, " + SITE_CONFIG.companyNameEn + " specialises in reinforced and non-reinforced concrete pipes, manholes, concrete barriers, and precast concrete infrastructure products for Jordan.",
         "aboutPage.historyTitle": "Infrastructure expertise & plant capabilities",
         "aboutPage.historyBody": "Our manufacturing programme is built for national infrastructure: automated and semi-automated production, engineering-controlled quality, and logistics suited to ministry, Water Authority, municipal, and Greater Amman Municipality (GAM) project environments.",
         "aboutPage.li1": "Reinforced and non-reinforced pipe lines with dimensional and materials discipline",

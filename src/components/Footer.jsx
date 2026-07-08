@@ -16,7 +16,7 @@ export default function Footer() {
           <div>
             <Link to="/" className="inline-flex items-center gap-2 text-lg font-bold text-white">
               <span className="rounded bg-primary-500 px-1.5 py-0.5">Δ</span>
-              Delta Cement
+              Delta Cement Products
             </Link>
             <p className="mt-3 text-sm text-slate-400">
               Quality cement products for construction excellence.
@@ -86,7 +86,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 border-t border-slate-800 pt-8 text-center text-sm text-slate-500">
-          © {new Date().getFullYear()} Delta Cement Products Company. All rights reserved.
+          © {new Date().getFullYear()} Delta Cement Products. All rights reserved.
         </div>
       </div>
     </footer>

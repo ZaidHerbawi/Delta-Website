@@ -41,10 +41,10 @@ export default function Home() {
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
           <div className="opacity-0 animate-slide-up [animation-fill-mode:forwards]">
             <h2 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-              About Delta Cement
+              About Delta Cement Products
             </h2>
             <p className="mt-4 text-lg text-slate-600">
-              Delta Cement Products Company has been a trusted name in construction materials for decades. We manufacture and supply a full range of cement and concrete products—from standard Portland cement to specialty and decorative solutions—backed by strict quality control and reliable delivery.
+              Delta Cement Products has been a trusted name in construction materials for decades. We manufacture and supply a full range of cement and concrete products—from standard Portland cement to specialty and decorative solutions—backed by strict quality control and reliable delivery.
             </p>
             <ul className="mt-6 space-y-3">
               {['Quality-assured products', 'On-time delivery', 'Technical support'].map((item, i) => (

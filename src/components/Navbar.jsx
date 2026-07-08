@@ -21,7 +21,7 @@ export default function Navbar() {
           className="flex items-center gap-2 text-xl font-bold tracking-tight text-primary-royal"
         >
           <span className="rounded bg-primary-royal px-1.5 py-0.5 text-white">Δ</span>
-          Delta Cement
+          Delta Cement Products
         </Link>
 
         {/* Desktop nav */}

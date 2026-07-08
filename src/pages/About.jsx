@@ -11,7 +11,7 @@ export default function About() {
             About Us
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-primary-100 opacity-0 animate-slide-up [animation-fill-mode:forwards] [animation-delay:0.1s]">
-            Delta Cement Products Company—quality, reliability, and partnership in every project.
+            Delta Cement Products—quality, reliability, and partnership in every project.
           </p>
         </div>
       </section>
@@ -28,7 +28,7 @@ export default function About() {
               <div>
                 <h2 className="text-2xl font-bold text-slate-900">Our History</h2>
                 <p className="mt-4 text-slate-600 leading-relaxed">
-                  Delta Cement Products Company was founded with a simple goal: to supply the construction industry with cement products that meet the highest standards of quality and consistency. Over the years we have grown from a regional supplier to a trusted national partner, investing in modern plants, R&D, and logistics so we can deliver on time, every time.
+                  Delta Cement Products was founded with a simple goal: to supply the construction industry with cement products that meet the highest standards of quality and consistency. Over the years we have grown from a regional supplier to a trusted national partner, investing in modern plants, R&D, and logistics so we can deliver on time, every time.
                 </p>
                 <p className="mt-4 text-slate-600 leading-relaxed">
                   Our commitment to safety, sustainability, and customer support has earned us long-term relationships with contractors, builders, and government projects alike.

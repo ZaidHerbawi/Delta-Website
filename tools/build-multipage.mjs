@@ -223,7 +223,7 @@ const homeIntro = `
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="reveal mx-auto max-w-3xl text-center">
           <p class="text-xs font-bold uppercase tracking-[0.2em] text-primary-600" data-i18n="home.intro.overline">Corporate overview</p>
-          <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl" data-i18n="aboutSummary.title">About Delta Cement Pipes Company</h2>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl" data-i18n="aboutSummary.title">About Delta Cement Products</h2>
           <p class="mt-5 text-lg leading-relaxed text-slate-600" data-i18n="aboutSummary.body">Since 1982 — industrial concrete infrastructure for Jordan.</p>
           <a href="about.html" class="hero-cta-3d mt-8 inline-flex items-center gap-2 rounded-xl bg-primary-royal px-6 py-3 text-sm font-bold text-white shadow-lg hover:bg-primary-800">
             <span data-i18n="aboutSummary.link">Learn our story</span>
@@ -355,11 +355,11 @@ function renderShell(active, mainContent, opts = {}) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Delta Cement Pipes Company</title>
-  <meta name="description" content="Since 1982 — Delta Cement Pipes Company: reinforced and non-reinforced concrete pipes, manholes, culverts, barriers, kerbstones, tiles, home connections, and precast infrastructure for Jordan." />
+  <title>Delta Cement Products</title>
+  <meta name="description" content="Since 1982 — Delta Cement Products: reinforced and non-reinforced concrete pipes, manholes, culverts, barriers, kerbstones, tiles, home connections, and precast infrastructure for Jordan." />
   <meta name="keywords" content="concrete pipes Jordan, cement pipes Jordan, precast concrete Jordan, manholes Jordan, infrastructure Jordan, RCP Jordan, Jersey barriers Jordan, box culverts Jordan, sewer pipes Jordan" />
-  <meta name="author" content="Delta Cement Pipes Company" />
-  <meta property="og:title" content="Delta Cement Pipes Company | Infrastructure & Precast" />
+  <meta name="author" content="Delta Cement Products" />
+  <meta property="og:title" content="Delta Cement Products | Infrastructure & Precast" />
   <meta property="og:description" content="Concrete pipes, manholes, culverts, barriers, kerbstones, tiles, and precast infrastructure — manufacturing since 1982 for Jordanian utilities and public works." />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#1e3a8a" />
@@ -403,7 +403,7 @@ function renderShell(active, mainContent, opts = {}) {
     <nav class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8" aria-label="Primary">
       <a href="index.html" class="brand-lockup flex min-w-0 shrink-0 items-center gap-2.5 text-base font-bold text-white sm:gap-3 sm:text-lg">
         <img src="./logo.png" alt="Delta Logo" class="brand-logo" width="50" height="50" decoding="async" />
-        <span class="brand-name max-w-[10rem] truncate sm:max-w-xs lg:max-w-none" data-i18n="nav.brand">Delta Cement Pipes Company</span>
+        <span class="brand-name max-w-[10rem] truncate sm:max-w-xs lg:max-w-none" data-i18n="nav.brand">Delta Cement Products</span>
       </a>
       <ul class="nav-scroll hidden max-w-[58vw] items-center gap-x-2 overflow-x-auto lg:flex xl:max-w-none xl:gap-x-3">
         ${desktop}
@@ -419,7 +419,7 @@ function renderShell(active, mainContent, opts = {}) {
     <div id="mobile-menu" class="hidden border-t border-white/10 bg-slate-900 px-4 py-4 lg:hidden">
       <a href="index.html" class="brand-lockup brand-lockup--mobile nav-mobile-link mb-3 flex items-center gap-3 text-base font-bold text-white">
         <img src="./logo.png" alt="Delta Logo" class="brand-logo" width="44" height="44" decoding="async" />
-        <span class="brand-name" data-i18n="nav.brand">Delta Cement Pipes Company</span>
+        <span class="brand-name" data-i18n="nav.brand">Delta Cement Products</span>
       </a>
       <ul class="flex flex-col gap-1">
         ${mobile}
