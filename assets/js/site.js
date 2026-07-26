@@ -12,6 +12,9 @@
       whatsappUrl: "https://wa.me/962795563364",
       facebookUrl: "https://www.facebook.com/Delta.Cement.Pipes/",
       mapsDirectionsUrl: "https://www.google.com/maps/dir//31.9317072,35.9941256",
+      siteUrl: "https://deltacementproducts.com",
+      brandAssetVersion: "20260708",
+      ogImageFile: "og-image.png",
       metaDescEn: "Since 1982 — Delta Cement Products: reinforced and non-reinforced concrete pipes, manholes, barriers, and precast infrastructure for Jordan.",
       metaDescAr: "منذ 1982 — شركة دلتا للمنتجات الاسمنتية: أنابيب خرسانية مسلحة وغير مسلحة، مناهل، حواجز، ومسبق للبنية التحتية في الأردن."
     };
@@ -563,6 +566,10 @@
       }
       var ogDesc = document.querySelector('meta[property="og:description"]');
       if (ogDesc) ogDesc.setAttribute("content", lang === "ar" ? SITE_CONFIG.metaDescAr : SITE_CONFIG.metaDescEn);
+      var ogImage = document.querySelector('meta[property="og:image"]');
+      if (ogImage) ogImage.setAttribute("content", SITE_CONFIG.siteUrl + "/" + SITE_CONFIG.ogImageFile + "?v=" + SITE_CONFIG.brandAssetVersion);
+      var twitterImage = document.querySelector('meta[name="twitter:image"]');
+      if (twitterImage) twitterImage.setAttribute("content", SITE_CONFIG.siteUrl + "/" + SITE_CONFIG.ogImageFile + "?v=" + SITE_CONFIG.brandAssetVersion);
       var modalPanel = document.getElementById("product-modal-panel");
       var modalContent = document.getElementById("modal-content");
       var dirVal = lang === "ar" ? "rtl" : "ltr";
