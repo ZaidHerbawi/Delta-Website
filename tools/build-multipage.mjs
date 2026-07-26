@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Split monolithic index.html into multi-page static site.
  * Run: node tools/build-multipage.mjs
  */
@@ -40,7 +40,7 @@ const section = {
   modal: slice('<div id="product-modal"', "  <script>"),
 };
 
-// Fix in-section anchor links → page links
+// Fix in-section anchor links â†’ page links
 function fixLinks(s) {
   return s
     .replace(/href="#home"/g, 'href="index.html"')
@@ -106,58 +106,58 @@ js = js.replace(
   '"nav.about": "About Us",'
 );
 
-js = js.replace('"nav.about": "حول",', '"nav.about": "من نحن",');
+js = js.replace('"nav.about": "ط­ظˆظ„",', '"nav.about": "ظ…ظ† ظ†ط­ظ†",');
 
 // Add PAGE_META after SITE_CONFIG
 const pageMeta = `
     const PAGE_META = {
       home: {
         titleEn: SITE_CONFIG.companyNameEn + " | Home",
-        titleAr: SITE_CONFIG.companyNameAr + " | الرئيسية",
+        titleAr: SITE_CONFIG.companyNameAr + " | ط§ظ„ط±ط¦ظٹط³ظٹط©",
         descEn: SITE_CONFIG.metaDescEn,
         descAr: SITE_CONFIG.metaDescAr
       },
       about: {
         titleEn: "About Us | " + SITE_CONFIG.companyNameEn,
-        titleAr: "من نحن | " + SITE_CONFIG.companyNameAr,
+        titleAr: "ظ…ظ† ظ†ط­ظ† | " + SITE_CONFIG.companyNameAr,
         descEn: "Company profile, history since 1982, vision, mission, and manufacturing capabilities.",
-        descAr: "الملف الشركاتي والتاريخ منذ 1982 والرؤية والرسالة وقدرات التصنيع."
+        descAr: "ط§ظ„ظ…ظ„ظپ ط§ظ„ط´ط±ظƒط§طھظٹ ظˆط§ظ„طھط§ط±ظٹط® ظ…ظ†ط° 1982 ظˆط§ظ„ط±ط¤ظٹط© ظˆط§ظ„ط±ط³ط§ظ„ط© ظˆظ‚ط¯ط±ط§طھ ط§ظ„طھطµظ†ظٹط¹."
       },
       products: {
         titleEn: "Products & Technical Data | " + SITE_CONFIG.companyNameEn,
-        titleAr: "المنتجات والبيانات الفنية | " + SITE_CONFIG.companyNameAr,
+        titleAr: "ط§ظ„ظ…ظ†طھط¬ط§طھ ظˆط§ظ„ط¨ظٹط§ظ†ط§طھ ط§ظ„ظپظ†ظٹط© | " + SITE_CONFIG.companyNameAr,
         descEn: "Full catalogue of concrete pipes, manholes, culverts, barriers, and precast infrastructure.",
-        descAr: "كتالوج الأنابيب والمناهل والكولفرت والحواجز والمسبق."
+        descAr: "ظƒطھط§ظ„ظˆط¬ ط§ظ„ط£ظ†ط§ط¨ظٹط¨ ظˆط§ظ„ظ…ظ†ط§ظ‡ظ„ ظˆط§ظ„ظƒظˆظ„ظپط±طھ ظˆط§ظ„ط­ظˆط§ط¬ط² ظˆط§ظ„ظ…ط³ط¨ظ‚."
       },
       manufacturing: {
         titleEn: "Manufacturing Process | " + SITE_CONFIG.companyNameEn,
-        titleAr: "عملية التصنيع | " + SITE_CONFIG.companyNameAr,
+        titleAr: "ط¹ظ…ظ„ظٹط© ط§ظ„طھطµظ†ظٹط¹ | " + SITE_CONFIG.companyNameAr,
         descEn: "Industrial production workflow from raw materials to delivery.",
-        descAr: "سير العمل الإنتاجي من المواد الأولية إلى التسليم."
+        descAr: "ط³ظٹط± ط§ظ„ط¹ظ…ظ„ ط§ظ„ط¥ظ†طھط§ط¬ظٹ ظ…ظ† ط§ظ„ظ…ظˆط§ط¯ ط§ظ„ط£ظˆظ„ظٹط© ط¥ظ„ظ‰ ط§ظ„طھط³ظ„ظٹظ…."
       },
       laboratory: {
         titleEn: "Laboratory Tests | " + SITE_CONFIG.companyNameEn,
-        titleAr: "الفحوص المخبرية | " + SITE_CONFIG.companyNameAr,
+        titleAr: "ط§ظ„ظپط­ظˆطµ ط§ظ„ظ…ط®ط¨ط±ظٹط© | " + SITE_CONFIG.companyNameAr,
         descEn: "Quality assurance, test results, and compliance documentation.",
-        descAr: "ضمان الجودة ونتائج الفحص ووثائق الامتثال."
+        descAr: "ط¶ظ…ط§ظ† ط§ظ„ط¬ظˆط¯ط© ظˆظ†طھط§ط¦ط¬ ط§ظ„ظپط­طµ ظˆظˆط«ط§ط¦ظ‚ ط§ظ„ط§ظ…طھط«ط§ظ„."
       },
       projects: {
         titleEn: "Projects | " + SITE_CONFIG.companyNameEn,
-        titleAr: "المشاريع | " + SITE_CONFIG.companyNameAr,
+        titleAr: "ط§ظ„ظ…ط´ط§ط±ظٹط¹ | " + SITE_CONFIG.companyNameAr,
         descEn: "Government, utility, and municipal infrastructure programmes.",
-        descAr: "برامج البنية التحتية الحكومية والمرافق والبلديات."
+        descAr: "ط¨ط±ط§ظ…ط¬ ط§ظ„ط¨ظ†ظٹط© ط§ظ„طھط­طھظٹط© ط§ظ„ط­ظƒظˆظ…ظٹط© ظˆط§ظ„ظ…ط±ط§ظپظ‚ ظˆط§ظ„ط¨ظ„ط¯ظٹط§طھ."
       },
       certifications: {
         titleEn: "Certifications & Standards | " + SITE_CONFIG.companyNameEn,
-        titleAr: "الشهادات والمعايير | " + SITE_CONFIG.companyNameAr,
+        titleAr: "ط§ظ„ط´ظ‡ط§ط¯ط§طھ ظˆط§ظ„ظ…ط¹ط§ظٹظٹط± | " + SITE_CONFIG.companyNameAr,
         descEn: "Jordanian, British, American standards and quality systems.",
-        descAr: "المعايير الأردنية والبريطانية والأمريكية وأنظمة الجودة."
+        descAr: "ط§ظ„ظ…ط¹ط§ظٹظٹط± ط§ظ„ط£ط±ط¯ظ†ظٹط© ظˆط§ظ„ط¨ط±ظٹط·ط§ظ†ظٹط© ظˆط§ظ„ط£ظ…ط±ظٹظƒظٹط© ظˆط£ظ†ط¸ظ…ط© ط§ظ„ط¬ظˆط¯ط©."
       },
       contact: {
         titleEn: "Contact | " + SITE_CONFIG.companyNameEn,
-        titleAr: "اتصل بنا | " + SITE_CONFIG.companyNameAr,
+        titleAr: "ط§طھطµظ„ ط¨ظ†ط§ | " + SITE_CONFIG.companyNameAr,
         descEn: "Request quotations, technical support, and visit our Amman facility.",
-        descAr: "طلب عروض أسعار ودعم فني وزيارة منشأتنا في عمان."
+        descAr: "ط·ظ„ط¨ ط¹ط±ظˆط¶ ط£ط³ط¹ط§ط± ظˆط¯ط¹ظ… ظپظ†ظٹ ظˆط²ظٹط§ط±ط© ظ…ظ†ط´ط£طھظ†ط§ ظپظٹ ط¹ظ…ط§ظ†."
       }
     };
 `;
@@ -224,7 +224,7 @@ const homeIntro = `
         <div class="reveal mx-auto max-w-3xl text-center">
           <p class="text-xs font-bold uppercase tracking-[0.2em] text-primary-600" data-i18n="home.intro.overline">Corporate overview</p>
           <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl" data-i18n="aboutSummary.title">About Delta Cement Products</h2>
-          <p class="mt-5 text-lg leading-relaxed text-slate-600" data-i18n="aboutSummary.body">Since 1982 — industrial concrete infrastructure for Jordan.</p>
+          <p class="mt-5 text-lg leading-relaxed text-slate-600" data-i18n="aboutSummary.body">Since 1982 â€” industrial concrete infrastructure for Jordan.</p>
           <a href="about.html" class="hero-cta-3d mt-8 inline-flex items-center gap-2 rounded-xl bg-primary-royal px-6 py-3 text-sm font-bold text-white shadow-lg hover:bg-primary-800">
             <span data-i18n="aboutSummary.link">Learn our story</span>
             <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
@@ -240,7 +240,7 @@ const homeProducts = `
         <div class="reveal mx-auto max-w-3xl text-center">
           <p class="text-xs font-bold uppercase tracking-[0.2em] text-primary-600" data-i18n="home.products.overline">Product range</p>
           <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl" data-i18n="products.title">Engineered precast & pipes</h2>
-          <p class="mt-4 text-lg text-slate-600" data-i18n="home.products.subtitle">A selection from our catalogue — full specifications on the products page.</p>
+          <p class="mt-4 text-lg text-slate-600" data-i18n="home.products.subtitle">A selection from our catalogue â€” full specifications on the products page.</p>
         </div>
         <div id="home-products-grid" class="perspective-wrap mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4"></div>
         <div class="reveal mt-12 text-center">
@@ -264,12 +264,12 @@ const homeCertPreview = `
         </div>
         <div class="home-cert-preview mt-12 grid gap-6 sm:grid-cols-2">
           <article class="reveal card-3d card-glass-dark rounded-2xl border border-white/10 p-6">
-            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-500/20 text-2xl" aria-hidden="true">◎</div>
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-500/20 text-2xl" aria-hidden="true">â—ژ</div>
             <h3 class="mt-4 text-lg font-bold" data-i18n="cert.card1Title">Jordanian standards</h3>
             <p class="mt-2 text-sm leading-relaxed text-slate-400" data-i18n="cert.card1Body">Production and documentation aligned to Jordanian codes and tender requirements for public infrastructure and utilities.</p>
           </article>
           <article class="reveal card-3d card-glass-dark rounded-2xl border border-white/10 p-6" style="transition-delay:80ms">
-            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-500/20 text-2xl" aria-hidden="true">📋</div>
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-500/20 text-2xl" aria-hidden="true">ًں“‹</div>
             <h3 class="mt-4 text-lg font-bold" data-i18n="cert.card4Title">Quality-controlled manufacturing</h3>
             <p class="mt-2 text-sm leading-relaxed text-slate-400" data-i18n="cert.card4Body">Systematic batching, curing, dimensional verification, and traceability across automated and semi-automated production lines.</p>
           </article>
@@ -301,7 +301,7 @@ js = js.replace(
   `"hero.ctaQuote": "Request Quotation",
         "home.intro.overline": "Corporate overview",
         "home.products.overline": "Product range",
-        "home.products.subtitle": "A selection from our catalogue — full specifications on the products page.",
+        "home.products.subtitle": "A selection from our catalogue â€” full specifications on the products page.",
         "home.products.viewAll": "View full catalogue",
         "home.cert.subtitle": "Aligned with Jordanian specifications and international references where cited in contracts.",
         "home.cert.viewAll": "View all standards",
@@ -310,16 +310,16 @@ js = js.replace(
 );
 
 js = js.replace(
-  '"hero.ctaQuote": "طلب عرض سعر",',
-  `"hero.ctaQuote": "طلب عرض سعر",
-        "home.intro.overline": "نظرة شركاتية",
-        "home.products.overline": "مجال المنتجات",
-        "home.products.subtitle": "عينة من الكتالوج — المواصفات الكاملة في صفحة المنتجات.",
-        "home.products.viewAll": "عرض الكتالوج الكامل",
-        "home.cert.subtitle": "مواءمة مع المواصفات الأردنية والمراجع الدولية عند ذكرها في العقود.",
-        "home.cert.viewAll": "عرض جميع المعايير",
-        "home.cta.title": "جاهزون لحزمة البنية التحتية القادمة؟",
-        "home.cta.subtitle": "اطلب جداول كميات أو تقديمات فنية أو حدد موعداً لزيارة منشأة الإنتاج.",`
+  '"hero.ctaQuote": "ط·ظ„ط¨ ط¹ط±ط¶ ط³ط¹ط±",',
+  `"hero.ctaQuote": "ط·ظ„ط¨ ط¹ط±ط¶ ط³ط¹ط±",
+        "home.intro.overline": "ظ†ط¸ط±ط© ط´ط±ظƒط§طھظٹط©",
+        "home.products.overline": "ظ…ط¬ط§ظ„ ط§ظ„ظ…ظ†طھط¬ط§طھ",
+        "home.products.subtitle": "ط¹ظٹظ†ط© ظ…ظ† ط§ظ„ظƒطھط§ظ„ظˆط¬ â€” ط§ظ„ظ…ظˆط§طµظپط§طھ ط§ظ„ظƒط§ظ…ظ„ط© ظپظٹ طµظپط­ط© ط§ظ„ظ…ظ†طھط¬ط§طھ.",
+        "home.products.viewAll": "ط¹ط±ط¶ ط§ظ„ظƒطھط§ظ„ظˆط¬ ط§ظ„ظƒط§ظ…ظ„",
+        "home.cert.subtitle": "ظ…ظˆط§ط،ظ…ط© ظ…ط¹ ط§ظ„ظ…ظˆط§طµظپط§طھ ط§ظ„ط£ط±ط¯ظ†ظٹط© ظˆط§ظ„ظ…ط±ط§ط¬ط¹ ط§ظ„ط¯ظˆظ„ظٹط© ط¹ظ†ط¯ ط°ظƒط±ظ‡ط§ ظپظٹ ط§ظ„ط¹ظ‚ظˆط¯.",
+        "home.cert.viewAll": "ط¹ط±ط¶ ط¬ظ…ظٹط¹ ط§ظ„ظ…ط¹ط§ظٹظٹط±",
+        "home.cta.title": "ط¬ط§ظ‡ط²ظˆظ† ظ„ط­ط²ظ…ط© ط§ظ„ط¨ظ†ظٹط© ط§ظ„طھط­طھظٹط© ط§ظ„ظ‚ط§ط¯ظ…ط©طں",
+        "home.cta.subtitle": "ط§ط·ظ„ط¨ ط¬ط¯ط§ظˆظ„ ظƒظ…ظٹط§طھ ط£ظˆ طھظ‚ط¯ظٹظ…ط§طھ ظپظ†ظٹط© ط£ظˆ ط­ط¯ط¯ ظ…ظˆط¹ط¯ط§ظ‹ ظ„ط²ظٹط§ط±ط© ظ…ظ†ط´ط£ط© ط§ظ„ط¥ظ†طھط§ط¬.",`
 );
 
 fs.writeFileSync(path.join(ROOT, "assets", "js", "site.js"), js);
@@ -356,11 +356,11 @@ function renderShell(active, mainContent, opts = {}) {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Delta Cement Products</title>
-  <meta name="description" content="Since 1982 — Delta Cement Products: reinforced and non-reinforced concrete pipes, manholes, culverts, barriers, kerbstones, tiles, home connections, and precast infrastructure for Jordan." />
+  <meta name="description" content="Since 1982 â€” Delta Cement Products: reinforced and non-reinforced concrete pipes, manholes, culverts, barriers, kerbstones, tiles, home connections, and precast infrastructure for Jordan." />
   <meta name="keywords" content="concrete pipes Jordan, cement pipes Jordan, precast concrete Jordan, manholes Jordan, infrastructure Jordan, RCP Jordan, Jersey barriers Jordan, box culverts Jordan, sewer pipes Jordan" />
   <meta name="author" content="Delta Cement Products" />
   <meta property="og:title" content="Delta Cement Products | Infrastructure & Precast" />
-  <meta property="og:description" content="Concrete pipes, manholes, culverts, barriers, kerbstones, tiles, and precast infrastructure — manufacturing since 1982 for Jordanian utilities and public works." />
+  <meta property="og:description" content="Concrete pipes, manholes, culverts, barriers, kerbstones, tiles, and precast infrastructure â€” manufacturing since 1982 for Jordanian utilities and public works." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://deltacementproducts.com/" />
   <meta property="og:image" content="https://deltacementproducts.com/og-image.png?v=20260708" />
@@ -371,7 +371,7 @@ function renderShell(active, mainContent, opts = {}) {
   <meta name="theme-color" content="#1e3a8a" />
   <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=20260708" />
   <link rel="icon" type="image/png" sizes="192x192" href="./favicon-192.png?v=20260708" />
-  <link rel="icon" type="image/png" href="./delta_logo.png?v=20260708" />
+  <link rel="icon" type="image/png" href="./logo.png?v=20260623" />
   <link rel="shortcut icon" href="./favicon-32.png?v=20260708" />
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=20260708" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -427,7 +427,7 @@ function renderShell(active, mainContent, opts = {}) {
       </ul>
       <div class="flex shrink-0 items-center gap-2">
         <button type="button" data-lang="en" class="lang-btn rounded-md border border-white/25 bg-white/10 px-2.5 py-1 text-xs font-bold text-white hover:bg-white/20" aria-pressed="true">EN</button>
-        <button type="button" data-lang="ar" class="lang-btn rounded-md border border-white/25 px-2.5 py-1 text-xs font-bold text-slate-300 hover:bg-white/10" aria-pressed="false">ع</button>
+        <button type="button" data-lang="ar" class="lang-btn rounded-md border border-white/25 px-2.5 py-1 text-xs font-bold text-slate-300 hover:bg-white/10" aria-pressed="false">ط¹</button>
         <button type="button" id="mobile-menu-btn" class="inline-flex rounded-lg p-2 text-white hover:bg-white/10 lg:hidden" aria-expanded="false" aria-controls="mobile-menu" data-i18n-attr="aria-label" data-i18n-attr-key="a11y.menu" aria-label="Menu">
           <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
@@ -448,7 +448,7 @@ function renderShell(active, mainContent, opts = {}) {
 ${mainContent}
   </main>
 
-  <a id="whatsapp-float" href="#" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 start-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-emerald-500 text-2xl text-white shadow-2xl shadow-emerald-900/40 transition hover:scale-110 hover:bg-emerald-400 focus:outline-none focus:ring-4 focus:ring-emerald-300/50" data-i18n-attr="aria-label" data-i18n-attr-key="a11y.whatsappFloat" aria-label="WhatsApp">💬</a>
+  <a id="whatsapp-float" href="#" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 start-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-emerald-500 text-2xl text-white shadow-2xl shadow-emerald-900/40 transition hover:scale-110 hover:bg-emerald-400 focus:outline-none focus:ring-4 focus:ring-emerald-300/50" data-i18n-attr="aria-label" data-i18n-attr-key="a11y.whatsappFloat" aria-label="WhatsApp">ًں’¬</a>
   <button type="button" id="scroll-top-btn" class="fixed bottom-6 end-6 z-50 hidden h-12 w-12 inline-flex items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-xl transition hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-primary-500/40" data-i18n-attr="aria-label" data-i18n-attr-key="a11y.scrollTop" aria-label="Back to top">
     <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/></svg>
   </button>
